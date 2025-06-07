@@ -1,0 +1,36 @@
+CMakeFiles/cork.dir/libcork/src/libcork/core/version.c.o: \
+  /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/libcork/src/libcork/core/version.c \
+  /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/libcork/include/libcork/config.h \
+  /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/libcork/include/libcork/config/config.h \
+  /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/libcork/include/libcork/config/version.h \
+  /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/libcork/include/libcork/config/arch.h \
+  /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/sys/param.h \
+  /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/sys/cdefs.h \
+  /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/android/versioning.h \
+  /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/android/api-level.h \
+  /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/bits/get_device_api_level_inlines.h \
+  /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/android/ndk-version.h \
+  /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/endian.h \
+  /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/sys/endian.h \
+  /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/include/stdint.h \
+  /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/stdint.h \
+  /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/bits/wchar_limits.h \
+  /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/include/stddef.h \
+  /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/include/__stddef_header_macro.h \
+  /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/include/__stddef_ptrdiff_t.h \
+  /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/include/__stddef_size_t.h \
+  /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/include/__stddef_wchar_t.h \
+  /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/include/__stddef_null.h \
+  /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/include/__stddef_offsetof.h \
+  /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/include/limits.h \
+  /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/limits.h \
+  /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/include/float.h \
+  /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/linux/limits.h \
+  /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/bits/posix_limits.h \
+  /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/linux/param.h \
+  /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/aarch64-linux-android/asm/param.h \
+  /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/asm-generic/param.h \
+  /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/libcork/include/libcork/config/linux.h \
+  /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/libcork/include/libcork/config/gcc.h \
+  /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/libcork/include/libcork/core/api.h \
+  /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/libcork/include/libcork/core/attributes.h

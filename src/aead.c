@@ -24,6 +24,9 @@
 #include "config.h"
 #endif
 
+#include <mbedtls/cipher.h>
+
+
 #include <mbedtls/version.h>
 #define CIPHER_UNSUPPORTED "unsupported"
 #include <time.h>
@@ -178,12 +181,22 @@ aead_cipher_encrypt(cipher_ctx_t *cipher_ctx,
     case AES192GCM:
     case AES128GCM:
 #if MBEDTLS_VERSION_NUMBER < 0x03000000
-        err = mbedtls_cipher_auth_encrypt(cipher_ctx->evp, n, nlen, ad, adlen,
-                                          m, mlen, c, clen, c + mlen, tlen);
+    err = mbedtls_cipher_auth_encrypt_ext(cipher_ctx->evp,
+                                          n, nlen,
+                                          ad, adlen,
+                                          m, mlen,
+                                          c, mlen,            // output, output_len
+                                          c + mlen, tlen);     // tag, tag_len
 #else
-        err = mbedtls_cipher_auth_encrypt_ext(cipher_ctx->evp, n, nlen, ad, adlen,
-                                              m, mlen, c, mlen + tlen, clen, tlen);
+    size_t olen = 0;
+    err = mbedtls_cipher_auth_encrypt(cipher_ctx->evp,
+                                      n, nlen,
+                                      ad, adlen,
+                                      m, mlen,
+                                      c, &olen,               // output, *olen
+                                      tlen);
 #endif
+
         *clen += tlen;
         break;
     case CHACHA20POLY1305IETF:
@@ -230,13 +243,24 @@ aead_cipher_decrypt(cipher_ctx_t *cipher_ctx,
     // Otherwise, just use the mbedTLS one with crappy AES-NI.
     case AES192GCM:
     case AES128GCM:
+
 #if MBEDTLS_VERSION_NUMBER < 0x03000000
-        err = mbedtls_cipher_auth_decrypt(cipher_ctx->evp, n, nlen, ad, adlen,
-                                          m, mlen - tlen, p, plen, m + mlen - tlen, tlen);
+    err = mbedtls_cipher_auth_decrypt_ext(cipher_ctx->evp,
+                                          n, nlen,
+                                          ad, adlen,
+                                          m, mlen - tlen,
+                                          p, mlen - tlen,      // output, output_len
+                                          m + mlen - tlen, tlen); // tag, tag_len
 #else
-        err = mbedtls_cipher_auth_decrypt_ext(cipher_ctx->evp, n, nlen, ad, adlen,
-                                              m, mlen, p, mlen - tlen, plen, tlen);
+    size_t olen = 0;
+    err = mbedtls_cipher_auth_decrypt(cipher_ctx->evp,
+                                      n, nlen,
+                                      ad, adlen,
+                                      m, mlen - tlen,
+                                      p, &olen,                // output, *olen
+                                      tlen);
 #endif
+
         break;
     case CHACHA20POLY1305IETF:
         err = crypto_aead_chacha20poly1305_ietf_decrypt(p, &long_plen, NULL, m, mlen,

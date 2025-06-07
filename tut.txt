@@ -1,0 +1,21 @@
+cmake .. \
+  -DCMAKE_TOOLCHAIN_FILE=$ANDROID_NDK/build/cmake/android.toolchain.cmake \
+  -DANDROID_ABI=arm64-v8a \
+  -DANDROID_PLATFORM=android-21 \
+  -DCMAKE_BUILD_TYPE=Release \
+  -DLIBEV=$HOME/libev/.libs/libev.a \
+  -DLIBEV_INCLUDE_DIR=$HOME/libev \
+  -DLIBSODIUM=$HOME/Android/sodium-build-output/lib/libsodium.a \
+  -DLIBSODIUM_INCLUDE_DIR=$HOME/Android/sodium-build-output/include \
+  -DLIBMBEDCRYPTO=$HOME/mbedtls/build-android/library/libmbedcrypto.a \
+  -DLIBMBEDTLS=$HOME/mbedtls/build-android/library/libmbedtls.a \
+  -DLIBMBEDTLS_INCLUDE_DIR=$HOME/mbedtls/build-install/include \
+  -DLIBUDNS=$HOME/c-ares/build-android/lib/libcares.a \
+  -DLIBUDNS_INCLUDE_DIR=$HOME/c-ares/include \
+  -DLIBPCRE=$HOME/pcre-8.45/build-install/lib/libpcre.a \
+  -DLIBPCREPOSIX=$HOME/pcre-8.45/build-install/lib/libpcreposix.a \
+  -DCMAKE_C_FLAGS="-I$HOME/c-ares/include -I$HOME/pcre-8.45/build-install/include" \
+  -DCMAKE_CXX_FLAGS="-I$HOME/c-ares/include -I$HOME/pcre-8.45/build-install/include" \
+  -DBUILD_SHARED_LIBS=OFF \
+  -DENABLE_SHARED=OFF
+______________________________________________________________________________________________________________________

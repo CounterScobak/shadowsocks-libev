@@ -24,6 +24,8 @@
 #include "config.h"
 #endif
 
+#include <errno.h>
+
 #include <sys/stat.h>
 #include <sys/types.h>
 #include <fcntl.h>
@@ -38,6 +40,7 @@
 #include <arpa/inet.h>
 #include <netdb.h>
 #include <netinet/in.h>
+#include <netinet/tcp.h>
 #endif
 #ifdef LIB_ONLY
 #include "shadowsocks.h"
@@ -638,7 +641,7 @@ server_stream(EV_P_ ev_io *w, buffer_t *buf)
             // connecting, wait until connected
             int r = connect(remote->fd, (struct sockaddr *)&(remote->addr), remote->addr_len);
 
-            if (r == -1 && errno != CONNECT_IN_PROGRESS) {
+            if (r == -1 && errno != EINPROGRESS) {
                 ERROR("connect");
                 close_and_free_remote(EV_A_ remote);
                 close_and_free_server(EV_A_ server);
@@ -689,7 +692,7 @@ server_stream(EV_P_ ev_io *w, buffer_t *buf)
                 }
                 // XXX: ConnectEx pending, check later in remote_send
                 if (WSAGetLastError() == ERROR_IO_PENDING) {
-                    err = CONNECT_IN_PROGRESS;
+                    err = EINPROGRESS;
                     break;
                 }
                 ERROR("ConnectEx");
@@ -723,7 +726,7 @@ server_stream(EV_P_ ev_io *w, buffer_t *buf)
                 s = send(remote->fd, remote->buf->data, remote->buf->len, 0);
 #endif
             if (s == -1) {
-                if (errno == CONNECT_IN_PROGRESS) {
+                if (errno == EINPROGRESS) {
                     // in progress, wait until connected
                     remote->buf->idx = 0;
                     ev_io_stop(EV_A_ & server_recv_ctx->io);
@@ -1972,8 +1975,11 @@ main(int argc, char **argv)
             FATAL("failed to resolve the provided hostname");
         }
         struct sockaddr *addr = (struct sockaddr *)storage;
-        udp_fd = init_udprelay(local_addr, local_port, addr,
-                               get_sockaddr_len(addr), mtu, crypto, listen_ctx.timeout, iface);
+//        udp_fd = init_udprelay(local_addr, local_port, addr,
+//                               get_sockaddr_len(addr), mtu, crypto, listen_ctx.timeout, iface);
+//	udp_fd = init_udprelay(local_addr, local_port, addr,
+//                       get_sockaddr_len(addr), mtu, crypto, listen_ctx.timeout);
+	udp_fd = init_udprelay(local_addr, local_port, mtu, crypto, listen_ctx.timeout, iface);	
     }
 
 #ifdef HAVE_LAUNCHD

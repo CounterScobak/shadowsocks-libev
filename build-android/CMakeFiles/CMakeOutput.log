@@ -1,0 +1,1018 @@
+The target system is: Android - 1 - aarch64
+The host system is: Linux - 6.8.0-60-generic - x86_64
+Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+Compiler: /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang 
+Build flags: -g;-DANDROID;-fdata-sections;-ffunction-sections;-funwind-tables;-fstack-protector-strong;-no-canonical-prefixes;-D_FORTIFY_SOURCE=2;-Wformat;-Werror=format-security;
+Id flags: -c;--target=aarch64-none-linux-android21 
+
+The output was:
+0
+
+
+Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CMakeCCompilerId.o"
+
+The C compiler identification is Clang, found in "/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/3.22.1/CompilerIdC/CMakeCCompilerId.o"
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+Compiler: /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ 
+Build flags: -g;-DANDROID;-fdata-sections;-ffunction-sections;-funwind-tables;-fstack-protector-strong;-no-canonical-prefixes;-D_FORTIFY_SOURCE=2;-Wformat;-Werror=format-security;;
+Id flags: -c;--target=aarch64-none-linux-android21 
+
+The output was:
+0
+
+
+Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CMakeCXXCompilerId.o"
+
+The CXX compiler identification is Clang, found in "/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.o"
+
+Detecting C compiler ABI info compiled with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_af382/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_af382.dir/build.make CMakeFiles/cmTC_af382.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_af382.dir/CMakeCCompilerABI.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat   -fPIE   -v -MD -MT CMakeFiles/cmTC_af382.dir/CMakeCCompilerABI.c.o -MF CMakeFiles/cmTC_af382.dir/CMakeCCompilerABI.c.o.d -o CMakeFiles/cmTC_af382.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake-3.22/Modules/CMakeCCompilerABI.c
+Android (13065274, +pgo, +bolt, +lto, +mlgo, based on r547379) clang version 20.0.0 (https://android.googlesource.com/toolchain/llvm-project b718bcaf8c198c82f3021447d943401e3ab5bd54)
+Target: aarch64-none-linux-android21
+Thread model: posix
+InstalledDir: /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin
+ (in-process)
+ "/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang" -cc1 -triple aarch64-none-linux-android21 -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=non-leaf -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=2 -target-cpu generic -target-feature +v8a -target-feature +fp-armv8 -target-feature +neon -target-feature +fix-cortex-a53-835769 -target-abi aapcs -debug-info-kind=constructor -dwarf-version=4 -debugger-tuning=gdb -fdebug-compilation-dir=/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp -v -ffunction-sections -fdata-sections -fcoverage-compilation-dir=/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp -resource-dir /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20 -dependency-file CMakeFiles/cmTC_af382.dir/CMakeCCompilerABI.c.o.d -MT CMakeFiles/cmTC_af382.dir/CMakeCCompilerABI.c.o -sys-header-deps -D ANDROID -D _FORTIFY_SOURCE=2 -isysroot /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -internal-isystem /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/include -internal-isystem /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/local/include -internal-externc-isystem /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/aarch64-linux-android -internal-externc-isystem /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/include -internal-externc-isystem /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include -Wformat -ferror-limit 19 -femulated-tls -stack-protector 2 -fno-signed-char -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -target-feature +outline-atomics -target-feature -fmv -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_af382.dir/CMakeCCompilerABI.c.o -x c /usr/share/cmake-3.22/Modules/CMakeCCompilerABI.c
+clang -cc1 version 20.0.0 based upon LLVM 20.0.0 default target x86_64-unknown-linux-gnu
+ignoring nonexistent directory "/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/local/include"
+ignoring nonexistent directory "/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/include"
+#include "..." search starts here:
+#include <...> search starts here:
+ /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/include
+ /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/aarch64-linux-android
+ /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include
+End of search list.
+Linking C executable cmTC_af382
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_af382.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat   -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments   -v CMakeFiles/cmTC_af382.dir/CMakeCCompilerABI.c.o -o cmTC_af382 
+Android (13065274, +pgo, +bolt, +lto, +mlgo, based on r547379) clang version 20.0.0 (https://android.googlesource.com/toolchain/llvm-project b718bcaf8c198c82f3021447d943401e3ab5bd54)
+Target: aarch64-none-linux-android21
+Thread model: posix
+InstalledDir: /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin
+ "/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/ld.lld" --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -EL --fix-cortex-a53-843419 -z now -z relro -z max-page-size=16384 --hash-style=both --eh-frame-hdr -m aarch64linux -pie -dynamic-linker /system/bin/linker64 -o cmTC_af382 /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android/21/crtbegin_dynamic.o -L/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/lib/linux/aarch64 -L/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android/21 -L/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android -L/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib --build-id=sha1 --no-rosegment --no-undefined-version --fatal-warnings --no-undefined CMakeFiles/cmTC_af382.dir/CMakeCCompilerABI.c.o /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/lib/linux/libclang_rt.builtins-aarch64-android.a -l:libunwind.a -ldl -lc /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/lib/linux/libclang_rt.builtins-aarch64-android.a -l:libunwind.a -ldl /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android/21/crtend_android.o
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Parsed C implicit include dir info from above output: rv=done
+  found start of include info
+  found start of implicit include info
+    add: [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/include]
+    add: [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/aarch64-linux-android]
+    add: [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include]
+  end of search list found
+  collapse include dir [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/include] ==> [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/include]
+  collapse include dir [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/aarch64-linux-android] ==> [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/aarch64-linux-android]
+  collapse include dir [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include] ==> [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include]
+  implicit include dirs: [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/include;/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/aarch64-linux-android;/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include]
+
+
+Parsed C implicit link information from above output:
+  link line regex: [^( *|.*[/\])(ld\.lld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\]+-)?ld|collect2)[^/\]*( |$)]
+  ignore line: [Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp]
+  ignore line: []
+  ignore line: [Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_af382/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_af382.dir/build.make CMakeFiles/cmTC_af382.dir/build]
+  ignore line: [gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp']
+  ignore line: [Building C object CMakeFiles/cmTC_af382.dir/CMakeCCompilerABI.c.o]
+  ignore line: [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat   -fPIE   -v -MD -MT CMakeFiles/cmTC_af382.dir/CMakeCCompilerABI.c.o -MF CMakeFiles/cmTC_af382.dir/CMakeCCompilerABI.c.o.d -o CMakeFiles/cmTC_af382.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake-3.22/Modules/CMakeCCompilerABI.c]
+  ignore line: [Android (13065274  +pgo  +bolt  +lto  +mlgo  based on r547379) clang version 20.0.0 (https://android.googlesource.com/toolchain/llvm-project b718bcaf8c198c82f3021447d943401e3ab5bd54)]
+  ignore line: [Target: aarch64-none-linux-android21]
+  ignore line: [Thread model: posix]
+  ignore line: [InstalledDir: /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin]
+  ignore line: [ (in-process)]
+  ignore line: [ "/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang" -cc1 -triple aarch64-none-linux-android21 -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=non-leaf -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=2 -target-cpu generic -target-feature +v8a -target-feature +fp-armv8 -target-feature +neon -target-feature +fix-cortex-a53-835769 -target-abi aapcs -debug-info-kind=constructor -dwarf-version=4 -debugger-tuning=gdb -fdebug-compilation-dir=/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp -v -ffunction-sections -fdata-sections -fcoverage-compilation-dir=/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp -resource-dir /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20 -dependency-file CMakeFiles/cmTC_af382.dir/CMakeCCompilerABI.c.o.d -MT CMakeFiles/cmTC_af382.dir/CMakeCCompilerABI.c.o -sys-header-deps -D ANDROID -D _FORTIFY_SOURCE=2 -isysroot /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -internal-isystem /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/include -internal-isystem /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/local/include -internal-externc-isystem /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/aarch64-linux-android -internal-externc-isystem /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/include -internal-externc-isystem /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include -Wformat -ferror-limit 19 -femulated-tls -stack-protector 2 -fno-signed-char -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -target-feature +outline-atomics -target-feature -fmv -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_af382.dir/CMakeCCompilerABI.c.o -x c /usr/share/cmake-3.22/Modules/CMakeCCompilerABI.c]
+  ignore line: [clang -cc1 version 20.0.0 based upon LLVM 20.0.0 default target x86_64-unknown-linux-gnu]
+  ignore line: [ignoring nonexistent directory "/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/local/include"]
+  ignore line: [ignoring nonexistent directory "/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/include"]
+  ignore line: [#include "..." search starts here:]
+  ignore line: [#include <...> search starts here:]
+  ignore line: [ /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/include]
+  ignore line: [ /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/aarch64-linux-android]
+  ignore line: [ /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include]
+  ignore line: [End of search list.]
+  ignore line: [Linking C executable cmTC_af382]
+  ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_af382.dir/link.txt --verbose=1]
+  ignore line: [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat   -static-libstdc++ -Wl --build-id=sha1 -Wl --no-rosegment -Wl --no-undefined-version -Wl --fatal-warnings -Wl --no-undefined -Qunused-arguments   -v CMakeFiles/cmTC_af382.dir/CMakeCCompilerABI.c.o -o cmTC_af382 ]
+  ignore line: [Android (13065274  +pgo  +bolt  +lto  +mlgo  based on r547379) clang version 20.0.0 (https://android.googlesource.com/toolchain/llvm-project b718bcaf8c198c82f3021447d943401e3ab5bd54)]
+  ignore line: [Target: aarch64-none-linux-android21]
+  ignore line: [Thread model: posix]
+  ignore line: [InstalledDir: /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin]
+  link line: [ "/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/ld.lld" --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -EL --fix-cortex-a53-843419 -z now -z relro -z max-page-size=16384 --hash-style=both --eh-frame-hdr -m aarch64linux -pie -dynamic-linker /system/bin/linker64 -o cmTC_af382 /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android/21/crtbegin_dynamic.o -L/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/lib/linux/aarch64 -L/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android/21 -L/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android -L/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib --build-id=sha1 --no-rosegment --no-undefined-version --fatal-warnings --no-undefined CMakeFiles/cmTC_af382.dir/CMakeCCompilerABI.c.o /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/lib/linux/libclang_rt.builtins-aarch64-android.a -l:libunwind.a -ldl -lc /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/lib/linux/libclang_rt.builtins-aarch64-android.a -l:libunwind.a -ldl /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android/21/crtend_android.o]
+    arg [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/ld.lld] ==> ignore
+    arg [--sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot] ==> ignore
+    arg [-EL] ==> ignore
+    arg [--fix-cortex-a53-843419] ==> ignore
+    arg [-znow] ==> ignore
+    arg [-zrelro] ==> ignore
+    arg [-zmax-page-size=16384] ==> ignore
+    arg [--hash-style=both] ==> ignore
+    arg [--eh-frame-hdr] ==> ignore
+    arg [-m] ==> ignore
+    arg [aarch64linux] ==> ignore
+    arg [-pie] ==> ignore
+    arg [-dynamic-linker] ==> ignore
+    arg [/system/bin/linker64] ==> ignore
+    arg [-o] ==> ignore
+    arg [cmTC_af382] ==> ignore
+    arg [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android/21/crtbegin_dynamic.o] ==> obj [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android/21/crtbegin_dynamic.o]
+    arg [-L/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/lib/linux/aarch64] ==> dir [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/lib/linux/aarch64]
+    arg [-L/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android/21] ==> dir [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android/21]
+    arg [-L/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android] ==> dir [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android]
+    arg [-L/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib] ==> dir [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib]
+    arg [--build-id=sha1] ==> ignore
+    arg [--no-rosegment] ==> ignore
+    arg [--no-undefined-version] ==> ignore
+    arg [--fatal-warnings] ==> ignore
+    arg [--no-undefined] ==> ignore
+    arg [CMakeFiles/cmTC_af382.dir/CMakeCCompilerABI.c.o] ==> ignore
+    arg [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/lib/linux/libclang_rt.builtins-aarch64-android.a] ==> lib [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/lib/linux/libclang_rt.builtins-aarch64-android.a]
+    arg [-l:libunwind.a] ==> lib [-l:libunwind.a]
+    arg [-ldl] ==> lib [dl]
+    arg [-lc] ==> lib [c]
+    arg [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/lib/linux/libclang_rt.builtins-aarch64-android.a] ==> lib [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/lib/linux/libclang_rt.builtins-aarch64-android.a]
+    arg [-l:libunwind.a] ==> lib [-l:libunwind.a]
+    arg [-ldl] ==> lib [dl]
+    arg [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android/21/crtend_android.o] ==> obj [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android/21/crtend_android.o]
+  remove lib [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/lib/linux/libclang_rt.builtins-aarch64-android.a]
+  remove lib [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/lib/linux/libclang_rt.builtins-aarch64-android.a]
+  collapse library dir [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/lib/linux/aarch64] ==> [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/lib/linux/aarch64]
+  collapse library dir [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android/21] ==> [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android/21]
+  collapse library dir [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android] ==> [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android]
+  collapse library dir [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib] ==> [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib]
+  implicit libs: [-l:libunwind.a;dl;c;-l:libunwind.a;dl]
+  implicit objs: [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android/21/crtbegin_dynamic.o;/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android/21/crtend_android.o]
+  implicit dirs: [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/lib/linux/aarch64;/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android/21;/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android;/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib]
+  implicit fwks: []
+
+
+Detecting CXX compiler ABI info compiled with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_578fe/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_578fe.dir/build.make CMakeFiles/cmTC_578fe.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_578fe.dir/CMakeCXXCompilerABI.cpp.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat    -fPIE   -v -MD -MT CMakeFiles/cmTC_578fe.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_578fe.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_578fe.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.22/Modules/CMakeCXXCompilerABI.cpp
+Android (13065274, +pgo, +bolt, +lto, +mlgo, based on r547379) clang version 20.0.0 (https://android.googlesource.com/toolchain/llvm-project b718bcaf8c198c82f3021447d943401e3ab5bd54)
+Target: aarch64-none-linux-android21
+Thread model: posix
+InstalledDir: /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin
+ (in-process)
+ "/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++" -cc1 -triple aarch64-none-linux-android21 -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=non-leaf -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=2 -target-cpu generic -target-feature +v8a -target-feature +fp-armv8 -target-feature +neon -target-feature +fix-cortex-a53-835769 -target-abi aapcs -debug-info-kind=constructor -dwarf-version=4 -debugger-tuning=gdb -fdebug-compilation-dir=/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp -v -ffunction-sections -fdata-sections -fcoverage-compilation-dir=/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp -resource-dir /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20 -dependency-file CMakeFiles/cmTC_578fe.dir/CMakeCXXCompilerABI.cpp.o.d -MT CMakeFiles/cmTC_578fe.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -D ANDROID -D _FORTIFY_SOURCE=2 -isysroot /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -internal-isystem /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/c++/v1 -internal-isystem /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/include -internal-isystem /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/local/include -internal-externc-isystem /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/aarch64-linux-android -internal-externc-isystem /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/include -internal-externc-isystem /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include -Wformat -fdeprecated-macro -ferror-limit 19 -femulated-tls -stack-protector 2 -fno-signed-char -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -target-feature +outline-atomics -target-feature -fmv -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_578fe.dir/CMakeCXXCompilerABI.cpp.o -x c++ /usr/share/cmake-3.22/Modules/CMakeCXXCompilerABI.cpp
+clang -cc1 version 20.0.0 based upon LLVM 20.0.0 default target x86_64-unknown-linux-gnu
+ignoring nonexistent directory "/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/local/include"
+ignoring nonexistent directory "/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/include"
+#include "..." search starts here:
+#include <...> search starts here:
+ /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/c++/v1
+ /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/include
+ /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/aarch64-linux-android
+ /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include
+End of search list.
+Linking CXX executable cmTC_578fe
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_578fe.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat    -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments   -v CMakeFiles/cmTC_578fe.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_578fe 
+Android (13065274, +pgo, +bolt, +lto, +mlgo, based on r547379) clang version 20.0.0 (https://android.googlesource.com/toolchain/llvm-project b718bcaf8c198c82f3021447d943401e3ab5bd54)
+Target: aarch64-none-linux-android21
+Thread model: posix
+InstalledDir: /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin
+ "/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/ld.lld" --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -EL --fix-cortex-a53-843419 -z now -z relro -z max-page-size=16384 --hash-style=both --eh-frame-hdr -m aarch64linux -pie -dynamic-linker /system/bin/linker64 -o cmTC_578fe /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android/21/crtbegin_dynamic.o -L/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/lib/linux/aarch64 -L/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android/21 -L/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android -L/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib --build-id=sha1 --no-rosegment --no-undefined-version --fatal-warnings --no-undefined CMakeFiles/cmTC_578fe.dir/CMakeCXXCompilerABI.cpp.o -Bstatic -lc++ -Bdynamic -lm /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/lib/linux/libclang_rt.builtins-aarch64-android.a -l:libunwind.a -ldl -lc /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/lib/linux/libclang_rt.builtins-aarch64-android.a -l:libunwind.a -ldl /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android/21/crtend_android.o
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Parsed CXX implicit include dir info from above output: rv=done
+  found start of include info
+  found start of implicit include info
+    add: [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/c++/v1]
+    add: [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/include]
+    add: [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/aarch64-linux-android]
+    add: [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include]
+  end of search list found
+  collapse include dir [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/c++/v1] ==> [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/c++/v1]
+  collapse include dir [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/include] ==> [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/include]
+  collapse include dir [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/aarch64-linux-android] ==> [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/aarch64-linux-android]
+  collapse include dir [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include] ==> [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include]
+  implicit include dirs: [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/c++/v1;/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/include;/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/aarch64-linux-android;/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include]
+
+
+Parsed CXX implicit link information from above output:
+  link line regex: [^( *|.*[/\])(ld\.lld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\]+-)?ld|collect2)[^/\]*( |$)]
+  ignore line: [Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp]
+  ignore line: []
+  ignore line: [Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_578fe/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_578fe.dir/build.make CMakeFiles/cmTC_578fe.dir/build]
+  ignore line: [gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp']
+  ignore line: [Building CXX object CMakeFiles/cmTC_578fe.dir/CMakeCXXCompilerABI.cpp.o]
+  ignore line: [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat    -fPIE   -v -MD -MT CMakeFiles/cmTC_578fe.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_578fe.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_578fe.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.22/Modules/CMakeCXXCompilerABI.cpp]
+  ignore line: [Android (13065274  +pgo  +bolt  +lto  +mlgo  based on r547379) clang version 20.0.0 (https://android.googlesource.com/toolchain/llvm-project b718bcaf8c198c82f3021447d943401e3ab5bd54)]
+  ignore line: [Target: aarch64-none-linux-android21]
+  ignore line: [Thread model: posix]
+  ignore line: [InstalledDir: /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin]
+  ignore line: [ (in-process)]
+  ignore line: [ "/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++" -cc1 -triple aarch64-none-linux-android21 -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=non-leaf -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=2 -target-cpu generic -target-feature +v8a -target-feature +fp-armv8 -target-feature +neon -target-feature +fix-cortex-a53-835769 -target-abi aapcs -debug-info-kind=constructor -dwarf-version=4 -debugger-tuning=gdb -fdebug-compilation-dir=/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp -v -ffunction-sections -fdata-sections -fcoverage-compilation-dir=/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp -resource-dir /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20 -dependency-file CMakeFiles/cmTC_578fe.dir/CMakeCXXCompilerABI.cpp.o.d -MT CMakeFiles/cmTC_578fe.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -D ANDROID -D _FORTIFY_SOURCE=2 -isysroot /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -internal-isystem /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/c++/v1 -internal-isystem /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/include -internal-isystem /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/local/include -internal-externc-isystem /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/aarch64-linux-android -internal-externc-isystem /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/include -internal-externc-isystem /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include -Wformat -fdeprecated-macro -ferror-limit 19 -femulated-tls -stack-protector 2 -fno-signed-char -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -target-feature +outline-atomics -target-feature -fmv -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_578fe.dir/CMakeCXXCompilerABI.cpp.o -x c++ /usr/share/cmake-3.22/Modules/CMakeCXXCompilerABI.cpp]
+  ignore line: [clang -cc1 version 20.0.0 based upon LLVM 20.0.0 default target x86_64-unknown-linux-gnu]
+  ignore line: [ignoring nonexistent directory "/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/local/include"]
+  ignore line: [ignoring nonexistent directory "/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/include"]
+  ignore line: [#include "..." search starts here:]
+  ignore line: [#include <...> search starts here:]
+  ignore line: [ /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/c++/v1]
+  ignore line: [ /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/include]
+  ignore line: [ /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/aarch64-linux-android]
+  ignore line: [ /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include]
+  ignore line: [End of search list.]
+  ignore line: [Linking CXX executable cmTC_578fe]
+  ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_578fe.dir/link.txt --verbose=1]
+  ignore line: [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat    -static-libstdc++ -Wl --build-id=sha1 -Wl --no-rosegment -Wl --no-undefined-version -Wl --fatal-warnings -Wl --no-undefined -Qunused-arguments   -v CMakeFiles/cmTC_578fe.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_578fe ]
+  ignore line: [Android (13065274  +pgo  +bolt  +lto  +mlgo  based on r547379) clang version 20.0.0 (https://android.googlesource.com/toolchain/llvm-project b718bcaf8c198c82f3021447d943401e3ab5bd54)]
+  ignore line: [Target: aarch64-none-linux-android21]
+  ignore line: [Thread model: posix]
+  ignore line: [InstalledDir: /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin]
+  link line: [ "/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/ld.lld" --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -EL --fix-cortex-a53-843419 -z now -z relro -z max-page-size=16384 --hash-style=both --eh-frame-hdr -m aarch64linux -pie -dynamic-linker /system/bin/linker64 -o cmTC_578fe /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android/21/crtbegin_dynamic.o -L/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/lib/linux/aarch64 -L/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android/21 -L/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android -L/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib --build-id=sha1 --no-rosegment --no-undefined-version --fatal-warnings --no-undefined CMakeFiles/cmTC_578fe.dir/CMakeCXXCompilerABI.cpp.o -Bstatic -lc++ -Bdynamic -lm /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/lib/linux/libclang_rt.builtins-aarch64-android.a -l:libunwind.a -ldl -lc /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/lib/linux/libclang_rt.builtins-aarch64-android.a -l:libunwind.a -ldl /home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android/21/crtend_android.o]
+    arg [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/ld.lld] ==> ignore
+    arg [--sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot] ==> ignore
+    arg [-EL] ==> ignore
+    arg [--fix-cortex-a53-843419] ==> ignore
+    arg [-znow] ==> ignore
+    arg [-zrelro] ==> ignore
+    arg [-zmax-page-size=16384] ==> ignore
+    arg [--hash-style=both] ==> ignore
+    arg [--eh-frame-hdr] ==> ignore
+    arg [-m] ==> ignore
+    arg [aarch64linux] ==> ignore
+    arg [-pie] ==> ignore
+    arg [-dynamic-linker] ==> ignore
+    arg [/system/bin/linker64] ==> ignore
+    arg [-o] ==> ignore
+    arg [cmTC_578fe] ==> ignore
+    arg [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android/21/crtbegin_dynamic.o] ==> obj [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android/21/crtbegin_dynamic.o]
+    arg [-L/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/lib/linux/aarch64] ==> dir [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/lib/linux/aarch64]
+    arg [-L/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android/21] ==> dir [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android/21]
+    arg [-L/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android] ==> dir [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android]
+    arg [-L/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib] ==> dir [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib]
+    arg [--build-id=sha1] ==> ignore
+    arg [--no-rosegment] ==> ignore
+    arg [--no-undefined-version] ==> ignore
+    arg [--fatal-warnings] ==> ignore
+    arg [--no-undefined] ==> ignore
+    arg [CMakeFiles/cmTC_578fe.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+    arg [-Bstatic] ==> search static
+    arg [-lc++] ==> lib [c++]
+    arg [-Bdynamic] ==> search dynamic
+    arg [-lm] ==> lib [m]
+    arg [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/lib/linux/libclang_rt.builtins-aarch64-android.a] ==> lib [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/lib/linux/libclang_rt.builtins-aarch64-android.a]
+    arg [-l:libunwind.a] ==> lib [-l:libunwind.a]
+    arg [-ldl] ==> lib [dl]
+    arg [-lc] ==> lib [c]
+    arg [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/lib/linux/libclang_rt.builtins-aarch64-android.a] ==> lib [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/lib/linux/libclang_rt.builtins-aarch64-android.a]
+    arg [-l:libunwind.a] ==> lib [-l:libunwind.a]
+    arg [-ldl] ==> lib [dl]
+    arg [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android/21/crtend_android.o] ==> obj [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android/21/crtend_android.o]
+  remove lib [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/lib/linux/libclang_rt.builtins-aarch64-android.a]
+  remove lib [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/lib/linux/libclang_rt.builtins-aarch64-android.a]
+  collapse library dir [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/lib/linux/aarch64] ==> [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/lib/linux/aarch64]
+  collapse library dir [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android/21] ==> [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android/21]
+  collapse library dir [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android] ==> [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android]
+  collapse library dir [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib] ==> [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib]
+  implicit libs: [c++;m;-l:libunwind.a;dl;c;-l:libunwind.a;dl]
+  implicit objs: [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android/21/crtbegin_dynamic.o;/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android/21/crtend_android.o]
+  implicit dirs: [/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/lib/clang/20/lib/linux/aarch64;/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android/21;/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib/aarch64-linux-android;/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/lib]
+  implicit fwks: []
+
+
+Determining if files dlfcn.h exist passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_e88ac/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_e88ac.dir/build.make CMakeFiles/cmTC_e88ac.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_e88ac.dir/HAVE_DLFCN_H.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -fPIE -MD -MT CMakeFiles/cmTC_e88ac.dir/HAVE_DLFCN_H.c.o -MF CMakeFiles/cmTC_e88ac.dir/HAVE_DLFCN_H.c.o.d -o CMakeFiles/cmTC_e88ac.dir/HAVE_DLFCN_H.c.o -c /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CheckIncludeFiles/HAVE_DLFCN_H.c
+Linking C executable cmTC_e88ac
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e88ac.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_e88ac.dir/HAVE_DLFCN_H.c.o -o cmTC_e88ac  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Determining if files fcntl.h exist passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_cc340/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_cc340.dir/build.make CMakeFiles/cmTC_cc340.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_cc340.dir/HAVE_FCNTL_H.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -fPIE -MD -MT CMakeFiles/cmTC_cc340.dir/HAVE_FCNTL_H.c.o -MF CMakeFiles/cmTC_cc340.dir/HAVE_FCNTL_H.c.o.d -o CMakeFiles/cmTC_cc340.dir/HAVE_FCNTL_H.c.o -c /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CheckIncludeFiles/HAVE_FCNTL_H.c
+Linking C executable cmTC_cc340
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_cc340.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_cc340.dir/HAVE_FCNTL_H.c.o -o cmTC_cc340  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Determining if the function fork exists passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_533a4/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_533a4.dir/build.make CMakeFiles/cmTC_533a4.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_533a4.dir/CheckFunctionExists.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99 -DCHECK_FUNCTION_EXISTS=fork -fPIE -MD -MT CMakeFiles/cmTC_533a4.dir/CheckFunctionExists.c.o -MF CMakeFiles/cmTC_533a4.dir/CheckFunctionExists.c.o.d -o CMakeFiles/cmTC_533a4.dir/CheckFunctionExists.c.o -c /usr/share/cmake-3.22/Modules/CheckFunctionExists.c
+Linking C executable cmTC_533a4
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_533a4.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99 -DCHECK_FUNCTION_EXISTS=fork -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_533a4.dir/CheckFunctionExists.c.o -o cmTC_533a4  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Determining if the function getpwnam_r exists passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_734d1/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_734d1.dir/build.make CMakeFiles/cmTC_734d1.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_734d1.dir/CheckFunctionExists.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99 -DCHECK_FUNCTION_EXISTS=getpwnam_r -fPIE -MD -MT CMakeFiles/cmTC_734d1.dir/CheckFunctionExists.c.o -MF CMakeFiles/cmTC_734d1.dir/CheckFunctionExists.c.o.d -o CMakeFiles/cmTC_734d1.dir/CheckFunctionExists.c.o -c /usr/share/cmake-3.22/Modules/CheckFunctionExists.c
+Linking C executable cmTC_734d1
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_734d1.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99 -DCHECK_FUNCTION_EXISTS=getpwnam_r -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_734d1.dir/CheckFunctionExists.c.o -o cmTC_734d1  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Determining if the function inet_ntop exists passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_93b9c/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_93b9c.dir/build.make CMakeFiles/cmTC_93b9c.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_93b9c.dir/CheckFunctionExists.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99 -DCHECK_FUNCTION_EXISTS=inet_ntop -fPIE -MD -MT CMakeFiles/cmTC_93b9c.dir/CheckFunctionExists.c.o -MF CMakeFiles/cmTC_93b9c.dir/CheckFunctionExists.c.o.d -o CMakeFiles/cmTC_93b9c.dir/CheckFunctionExists.c.o -c /usr/share/cmake-3.22/Modules/CheckFunctionExists.c
+Linking C executable cmTC_93b9c
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_93b9c.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99 -DCHECK_FUNCTION_EXISTS=inet_ntop -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_93b9c.dir/CheckFunctionExists.c.o -o cmTC_93b9c  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Determining if files inttypes.h exist passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_7fe95/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_7fe95.dir/build.make CMakeFiles/cmTC_7fe95.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_7fe95.dir/HAVE_INTTYPES_H.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -fPIE -MD -MT CMakeFiles/cmTC_7fe95.dir/HAVE_INTTYPES_H.c.o -MF CMakeFiles/cmTC_7fe95.dir/HAVE_INTTYPES_H.c.o.d -o CMakeFiles/cmTC_7fe95.dir/HAVE_INTTYPES_H.c.o -c /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CheckIncludeFiles/HAVE_INTTYPES_H.c
+Linking C executable cmTC_7fe95
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_7fe95.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_7fe95.dir/HAVE_INTTYPES_H.c.o -o cmTC_7fe95  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Determining if files langinfo.h exist passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_288fe/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_288fe.dir/build.make CMakeFiles/cmTC_288fe.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_288fe.dir/HAVE_LANGINFO_H.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -fPIE -MD -MT CMakeFiles/cmTC_288fe.dir/HAVE_LANGINFO_H.c.o -MF CMakeFiles/cmTC_288fe.dir/HAVE_LANGINFO_H.c.o.d -o CMakeFiles/cmTC_288fe.dir/HAVE_LANGINFO_H.c.o -c /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CheckIncludeFiles/HAVE_LANGINFO_H.c
+Linking C executable cmTC_288fe
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_288fe.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_288fe.dir/HAVE_LANGINFO_H.c.o -o cmTC_288fe  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Determining if files limits.h exist passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_03425/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_03425.dir/build.make CMakeFiles/cmTC_03425.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_03425.dir/HAVE_LIMITS_H.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -fPIE -MD -MT CMakeFiles/cmTC_03425.dir/HAVE_LIMITS_H.c.o -MF CMakeFiles/cmTC_03425.dir/HAVE_LIMITS_H.c.o.d -o CMakeFiles/cmTC_03425.dir/HAVE_LIMITS_H.c.o -c /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CheckIncludeFiles/HAVE_LIMITS_H.c
+Linking C executable cmTC_03425
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_03425.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_03425.dir/HAVE_LIMITS_H.c.o -o cmTC_03425  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Determining if files linux/if.h exist passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_ebb6a/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_ebb6a.dir/build.make CMakeFiles/cmTC_ebb6a.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_ebb6a.dir/HAVE_LINUX_IF_H.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -fPIE -MD -MT CMakeFiles/cmTC_ebb6a.dir/HAVE_LINUX_IF_H.c.o -MF CMakeFiles/cmTC_ebb6a.dir/HAVE_LINUX_IF_H.c.o.d -o CMakeFiles/cmTC_ebb6a.dir/HAVE_LINUX_IF_H.c.o -c /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CheckIncludeFiles/HAVE_LINUX_IF_H.c
+Linking C executable cmTC_ebb6a
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ebb6a.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_ebb6a.dir/HAVE_LINUX_IF_H.c.o -o cmTC_ebb6a  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Determining if files linux/netfilter_ipv4.h exist passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_9b62e/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_9b62e.dir/build.make CMakeFiles/cmTC_9b62e.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_9b62e.dir/HAVE_LINUX_NETFILTER_IPV4_H.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -fPIE -MD -MT CMakeFiles/cmTC_9b62e.dir/HAVE_LINUX_NETFILTER_IPV4_H.c.o -MF CMakeFiles/cmTC_9b62e.dir/HAVE_LINUX_NETFILTER_IPV4_H.c.o.d -o CMakeFiles/cmTC_9b62e.dir/HAVE_LINUX_NETFILTER_IPV4_H.c.o -c /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CheckIncludeFiles/HAVE_LINUX_NETFILTER_IPV4_H.c
+Linking C executable cmTC_9b62e
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_9b62e.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_9b62e.dir/HAVE_LINUX_NETFILTER_IPV4_H.c.o -o cmTC_9b62e  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Determining if files linux/netfilter_ipv6/ip6_tables.h exist passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_d181f/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_d181f.dir/build.make CMakeFiles/cmTC_d181f.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_d181f.dir/HAVE_LINUX_NETFILTER_IPV6_IP6_TABLES_H.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -fPIE -MD -MT CMakeFiles/cmTC_d181f.dir/HAVE_LINUX_NETFILTER_IPV6_IP6_TABLES_H.c.o -MF CMakeFiles/cmTC_d181f.dir/HAVE_LINUX_NETFILTER_IPV6_IP6_TABLES_H.c.o.d -o CMakeFiles/cmTC_d181f.dir/HAVE_LINUX_NETFILTER_IPV6_IP6_TABLES_H.c.o -c /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CheckIncludeFiles/HAVE_LINUX_NETFILTER_IPV6_IP6_TABLES_H.c
+Linking C executable cmTC_d181f
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d181f.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_d181f.dir/HAVE_LINUX_NETFILTER_IPV6_IP6_TABLES_H.c.o -o cmTC_d181f  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Determining if files locale.h exist passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_24997/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_24997.dir/build.make CMakeFiles/cmTC_24997.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_24997.dir/HAVE_LOCALE_H.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -fPIE -MD -MT CMakeFiles/cmTC_24997.dir/HAVE_LOCALE_H.c.o -MF CMakeFiles/cmTC_24997.dir/HAVE_LOCALE_H.c.o.d -o CMakeFiles/cmTC_24997.dir/HAVE_LOCALE_H.c.o -c /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CheckIncludeFiles/HAVE_LOCALE_H.c
+Linking C executable cmTC_24997
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_24997.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_24997.dir/HAVE_LOCALE_H.c.o -o cmTC_24997  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Determining if the function malloc exists passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_07158/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_07158.dir/build.make CMakeFiles/cmTC_07158.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_07158.dir/CheckFunctionExists.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99 -DCHECK_FUNCTION_EXISTS=malloc -fPIE -MD -MT CMakeFiles/cmTC_07158.dir/CheckFunctionExists.c.o -MF CMakeFiles/cmTC_07158.dir/CheckFunctionExists.c.o.d -o CMakeFiles/cmTC_07158.dir/CheckFunctionExists.c.o -c /usr/share/cmake-3.22/Modules/CheckFunctionExists.c
+/usr/share/cmake-3.22/Modules/CheckFunctionExists.c:7:3: warning: incompatible redeclaration of library function 'malloc' [-Wincompatible-library-redeclaration]
+    7 |   CHECK_FUNCTION_EXISTS(void);
+      |   ^
+<command line>:3:31: note: expanded from macro 'CHECK_FUNCTION_EXISTS'
+    3 | #define CHECK_FUNCTION_EXISTS malloc
+      |                               ^
+/usr/share/cmake-3.22/Modules/CheckFunctionExists.c:7:3: note: 'malloc' is a builtin with type 'void *(unsigned long)'
+<command line>:3:31: note: expanded from macro 'CHECK_FUNCTION_EXISTS'
+    3 | #define CHECK_FUNCTION_EXISTS malloc
+      |                               ^
+1 warning generated.
+Linking C executable cmTC_07158
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_07158.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99 -DCHECK_FUNCTION_EXISTS=malloc -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_07158.dir/CheckFunctionExists.c.o -o cmTC_07158  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Determining if files memory.h exist passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_95177/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_95177.dir/build.make CMakeFiles/cmTC_95177.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_95177.dir/HAVE_MEMORY_H.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -fPIE -MD -MT CMakeFiles/cmTC_95177.dir/HAVE_MEMORY_H.c.o -MF CMakeFiles/cmTC_95177.dir/HAVE_MEMORY_H.c.o.d -o CMakeFiles/cmTC_95177.dir/HAVE_MEMORY_H.c.o -c /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CheckIncludeFiles/HAVE_MEMORY_H.c
+Linking C executable cmTC_95177
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_95177.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_95177.dir/HAVE_MEMORY_H.c.o -o cmTC_95177  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Determining if the function memset exists passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_95ddc/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_95ddc.dir/build.make CMakeFiles/cmTC_95ddc.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_95ddc.dir/CheckFunctionExists.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99 -DCHECK_FUNCTION_EXISTS=memset -fPIE -MD -MT CMakeFiles/cmTC_95ddc.dir/CheckFunctionExists.c.o -MF CMakeFiles/cmTC_95ddc.dir/CheckFunctionExists.c.o.d -o CMakeFiles/cmTC_95ddc.dir/CheckFunctionExists.c.o -c /usr/share/cmake-3.22/Modules/CheckFunctionExists.c
+/usr/share/cmake-3.22/Modules/CheckFunctionExists.c:7:3: warning: incompatible redeclaration of library function 'memset' [-Wincompatible-library-redeclaration]
+    7 |   CHECK_FUNCTION_EXISTS(void);
+      |   ^
+<command line>:3:31: note: expanded from macro 'CHECK_FUNCTION_EXISTS'
+    3 | #define CHECK_FUNCTION_EXISTS memset
+      |                               ^
+/usr/share/cmake-3.22/Modules/CheckFunctionExists.c:7:3: note: 'memset' is a builtin with type 'void *(void *, int, unsigned long)'
+<command line>:3:31: note: expanded from macro 'CHECK_FUNCTION_EXISTS'
+    3 | #define CHECK_FUNCTION_EXISTS memset
+      |                               ^
+1 warning generated.
+Linking C executable cmTC_95ddc
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_95ddc.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99 -DCHECK_FUNCTION_EXISTS=memset -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_95ddc.dir/CheckFunctionExists.c.o -o cmTC_95ddc  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Determining if files netdb.h exist passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_a569e/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_a569e.dir/build.make CMakeFiles/cmTC_a569e.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_a569e.dir/HAVE_NETDB_H.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -fPIE -MD -MT CMakeFiles/cmTC_a569e.dir/HAVE_NETDB_H.c.o -MF CMakeFiles/cmTC_a569e.dir/HAVE_NETDB_H.c.o.d -o CMakeFiles/cmTC_a569e.dir/HAVE_NETDB_H.c.o -c /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CheckIncludeFiles/HAVE_NETDB_H.c
+Linking C executable cmTC_a569e
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a569e.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_a569e.dir/HAVE_NETDB_H.c.o -o cmTC_a569e  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Determining if files netinet/in.h exist passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_6e54b/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_6e54b.dir/build.make CMakeFiles/cmTC_6e54b.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_6e54b.dir/HAVE_NETINET_IN_H.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -fPIE -MD -MT CMakeFiles/cmTC_6e54b.dir/HAVE_NETINET_IN_H.c.o -MF CMakeFiles/cmTC_6e54b.dir/HAVE_NETINET_IN_H.c.o.d -o CMakeFiles/cmTC_6e54b.dir/HAVE_NETINET_IN_H.c.o -c /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CheckIncludeFiles/HAVE_NETINET_IN_H.c
+Linking C executable cmTC_6e54b
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_6e54b.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_6e54b.dir/HAVE_NETINET_IN_H.c.o -o cmTC_6e54b  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Determining if files netinet/tcp.h exist passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_b9dfa/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_b9dfa.dir/build.make CMakeFiles/cmTC_b9dfa.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_b9dfa.dir/HAVE_NETINET_TCP_H.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -fPIE -MD -MT CMakeFiles/cmTC_b9dfa.dir/HAVE_NETINET_TCP_H.c.o -MF CMakeFiles/cmTC_b9dfa.dir/HAVE_NETINET_TCP_H.c.o.d -o CMakeFiles/cmTC_b9dfa.dir/HAVE_NETINET_TCP_H.c.o -c /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CheckIncludeFiles/HAVE_NETINET_TCP_H.c
+Linking C executable cmTC_b9dfa
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_b9dfa.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_b9dfa.dir/HAVE_NETINET_TCP_H.c.o -o cmTC_b9dfa  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Determining if files linux/tcp.h exist passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_35eef/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_35eef.dir/build.make CMakeFiles/cmTC_35eef.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_35eef.dir/HAVE_LINUX_TCP_H.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -fPIE -MD -MT CMakeFiles/cmTC_35eef.dir/HAVE_LINUX_TCP_H.c.o -MF CMakeFiles/cmTC_35eef.dir/HAVE_LINUX_TCP_H.c.o.d -o CMakeFiles/cmTC_35eef.dir/HAVE_LINUX_TCP_H.c.o -c /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CheckIncludeFiles/HAVE_LINUX_TCP_H.c
+Linking C executable cmTC_35eef
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_35eef.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_35eef.dir/HAVE_LINUX_TCP_H.c.o -o cmTC_35eef  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Determining if files net/if.h exist passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_e309e/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_e309e.dir/build.make CMakeFiles/cmTC_e309e.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_e309e.dir/HAVE_NET_IF_H.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -fPIE -MD -MT CMakeFiles/cmTC_e309e.dir/HAVE_NET_IF_H.c.o -MF CMakeFiles/cmTC_e309e.dir/HAVE_NET_IF_H.c.o.d -o CMakeFiles/cmTC_e309e.dir/HAVE_NET_IF_H.c.o -c /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CheckIncludeFiles/HAVE_NET_IF_H.c
+Linking C executable cmTC_e309e
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e309e.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_e309e.dir/HAVE_NET_IF_H.c.o -o cmTC_e309e  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Determining if the PTHREAD_PRIO_INHERIT exist passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_3eca2/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_3eca2.dir/build.make CMakeFiles/cmTC_3eca2.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_3eca2.dir/CheckSymbolExists.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat  -std=gnu99  -fPIE -MD -MT CMakeFiles/cmTC_3eca2.dir/CheckSymbolExists.c.o -MF CMakeFiles/cmTC_3eca2.dir/CheckSymbolExists.c.o.d -o CMakeFiles/cmTC_3eca2.dir/CheckSymbolExists.c.o -c /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp/CheckSymbolExists.c
+Linking C executable cmTC_3eca2
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_3eca2.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat  -std=gnu99  -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_3eca2.dir/CheckSymbolExists.c.o -o cmTC_3eca2  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+File /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp/CheckSymbolExists.c:
+/* */
+#include <pthread.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef PTHREAD_PRIO_INHERIT
+  return ((int*)(&PTHREAD_PRIO_INHERIT))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+Determining if the function select exists passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_a03f6/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_a03f6.dir/build.make CMakeFiles/cmTC_a03f6.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_a03f6.dir/CheckFunctionExists.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99 -DCHECK_FUNCTION_EXISTS=select -fPIE -MD -MT CMakeFiles/cmTC_a03f6.dir/CheckFunctionExists.c.o -MF CMakeFiles/cmTC_a03f6.dir/CheckFunctionExists.c.o.d -o CMakeFiles/cmTC_a03f6.dir/CheckFunctionExists.c.o -c /usr/share/cmake-3.22/Modules/CheckFunctionExists.c
+Linking C executable cmTC_a03f6
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a03f6.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99 -DCHECK_FUNCTION_EXISTS=select -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_a03f6.dir/CheckFunctionExists.c.o -o cmTC_a03f6  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Determining if the function setresuid exists passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_cdb58/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_cdb58.dir/build.make CMakeFiles/cmTC_cdb58.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_cdb58.dir/CheckFunctionExists.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99 -DCHECK_FUNCTION_EXISTS=setresuid -fPIE -MD -MT CMakeFiles/cmTC_cdb58.dir/CheckFunctionExists.c.o -MF CMakeFiles/cmTC_cdb58.dir/CheckFunctionExists.c.o.d -o CMakeFiles/cmTC_cdb58.dir/CheckFunctionExists.c.o -c /usr/share/cmake-3.22/Modules/CheckFunctionExists.c
+Linking C executable cmTC_cdb58
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_cdb58.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99 -DCHECK_FUNCTION_EXISTS=setresuid -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_cdb58.dir/CheckFunctionExists.c.o -o cmTC_cdb58  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Determining if the function setreuid exists passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_4c121/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_4c121.dir/build.make CMakeFiles/cmTC_4c121.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_4c121.dir/CheckFunctionExists.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99 -DCHECK_FUNCTION_EXISTS=setreuid -fPIE -MD -MT CMakeFiles/cmTC_4c121.dir/CheckFunctionExists.c.o -MF CMakeFiles/cmTC_4c121.dir/CheckFunctionExists.c.o.d -o CMakeFiles/cmTC_4c121.dir/CheckFunctionExists.c.o -c /usr/share/cmake-3.22/Modules/CheckFunctionExists.c
+Linking C executable cmTC_4c121
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4c121.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99 -DCHECK_FUNCTION_EXISTS=setreuid -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_4c121.dir/CheckFunctionExists.c.o -o cmTC_4c121  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Determining if the function setrlimit exists passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_12f6a/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_12f6a.dir/build.make CMakeFiles/cmTC_12f6a.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_12f6a.dir/CheckFunctionExists.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99 -DCHECK_FUNCTION_EXISTS=setrlimit -fPIE -MD -MT CMakeFiles/cmTC_12f6a.dir/CheckFunctionExists.c.o -MF CMakeFiles/cmTC_12f6a.dir/CheckFunctionExists.c.o.d -o CMakeFiles/cmTC_12f6a.dir/CheckFunctionExists.c.o -c /usr/share/cmake-3.22/Modules/CheckFunctionExists.c
+Linking C executable cmTC_12f6a
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_12f6a.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99 -DCHECK_FUNCTION_EXISTS=setrlimit -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_12f6a.dir/CheckFunctionExists.c.o -o cmTC_12f6a  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Determining if the function socket exists passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_2a975/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_2a975.dir/build.make CMakeFiles/cmTC_2a975.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_2a975.dir/CheckFunctionExists.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99 -DCHECK_FUNCTION_EXISTS=socket -fPIE -MD -MT CMakeFiles/cmTC_2a975.dir/CheckFunctionExists.c.o -MF CMakeFiles/cmTC_2a975.dir/CheckFunctionExists.c.o.d -o CMakeFiles/cmTC_2a975.dir/CheckFunctionExists.c.o -c /usr/share/cmake-3.22/Modules/CheckFunctionExists.c
+Linking C executable cmTC_2a975
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_2a975.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99 -DCHECK_FUNCTION_EXISTS=socket -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_2a975.dir/CheckFunctionExists.c.o -o cmTC_2a975  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Determining if files stdint.h exist passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_2e85d/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_2e85d.dir/build.make CMakeFiles/cmTC_2e85d.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_2e85d.dir/HAVE_STDINT_H.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -fPIE -MD -MT CMakeFiles/cmTC_2e85d.dir/HAVE_STDINT_H.c.o -MF CMakeFiles/cmTC_2e85d.dir/HAVE_STDINT_H.c.o.d -o CMakeFiles/cmTC_2e85d.dir/HAVE_STDINT_H.c.o -c /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CheckIncludeFiles/HAVE_STDINT_H.c
+Linking C executable cmTC_2e85d
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_2e85d.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_2e85d.dir/HAVE_STDINT_H.c.o -o cmTC_2e85d  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Determining if files stdlib.h exist passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_84fc4/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_84fc4.dir/build.make CMakeFiles/cmTC_84fc4.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_84fc4.dir/HAVE_STDLIB_H.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -fPIE -MD -MT CMakeFiles/cmTC_84fc4.dir/HAVE_STDLIB_H.c.o -MF CMakeFiles/cmTC_84fc4.dir/HAVE_STDLIB_H.c.o.d -o CMakeFiles/cmTC_84fc4.dir/HAVE_STDLIB_H.c.o -c /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CheckIncludeFiles/HAVE_STDLIB_H.c
+Linking C executable cmTC_84fc4
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_84fc4.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_84fc4.dir/HAVE_STDLIB_H.c.o -o cmTC_84fc4  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Determining if the function strerror exists passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_87ee1/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_87ee1.dir/build.make CMakeFiles/cmTC_87ee1.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_87ee1.dir/CheckFunctionExists.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99 -DCHECK_FUNCTION_EXISTS=strerror -fPIE -MD -MT CMakeFiles/cmTC_87ee1.dir/CheckFunctionExists.c.o -MF CMakeFiles/cmTC_87ee1.dir/CheckFunctionExists.c.o.d -o CMakeFiles/cmTC_87ee1.dir/CheckFunctionExists.c.o -c /usr/share/cmake-3.22/Modules/CheckFunctionExists.c
+/usr/share/cmake-3.22/Modules/CheckFunctionExists.c:7:3: warning: incompatible redeclaration of library function 'strerror' [-Wincompatible-library-redeclaration]
+    7 |   CHECK_FUNCTION_EXISTS(void);
+      |   ^
+<command line>:3:31: note: expanded from macro 'CHECK_FUNCTION_EXISTS'
+    3 | #define CHECK_FUNCTION_EXISTS strerror
+      |                               ^
+/usr/share/cmake-3.22/Modules/CheckFunctionExists.c:7:3: note: 'strerror' is a builtin with type 'char *(int)'
+<command line>:3:31: note: expanded from macro 'CHECK_FUNCTION_EXISTS'
+    3 | #define CHECK_FUNCTION_EXISTS strerror
+      |                               ^
+1 warning generated.
+Linking C executable cmTC_87ee1
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_87ee1.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99 -DCHECK_FUNCTION_EXISTS=strerror -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_87ee1.dir/CheckFunctionExists.c.o -o cmTC_87ee1  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Determining if files strings.h exist passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_e2266/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_e2266.dir/build.make CMakeFiles/cmTC_e2266.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_e2266.dir/HAVE_STRINGS_H.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -fPIE -MD -MT CMakeFiles/cmTC_e2266.dir/HAVE_STRINGS_H.c.o -MF CMakeFiles/cmTC_e2266.dir/HAVE_STRINGS_H.c.o.d -o CMakeFiles/cmTC_e2266.dir/HAVE_STRINGS_H.c.o -c /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CheckIncludeFiles/HAVE_STRINGS_H.c
+Linking C executable cmTC_e2266
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e2266.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_e2266.dir/HAVE_STRINGS_H.c.o -o cmTC_e2266  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Determining if files string.h exist passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_475fa/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_475fa.dir/build.make CMakeFiles/cmTC_475fa.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_475fa.dir/HAVE_STRING_H.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -fPIE -MD -MT CMakeFiles/cmTC_475fa.dir/HAVE_STRING_H.c.o -MF CMakeFiles/cmTC_475fa.dir/HAVE_STRING_H.c.o.d -o CMakeFiles/cmTC_475fa.dir/HAVE_STRING_H.c.o -c /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CheckIncludeFiles/HAVE_STRING_H.c
+Linking C executable cmTC_475fa
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_475fa.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_475fa.dir/HAVE_STRING_H.c.o -o cmTC_475fa  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Determining if files sys/ioctl.h exist passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_21f54/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_21f54.dir/build.make CMakeFiles/cmTC_21f54.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_21f54.dir/HAVE_SYS_IOCTL_H.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -fPIE -MD -MT CMakeFiles/cmTC_21f54.dir/HAVE_SYS_IOCTL_H.c.o -MF CMakeFiles/cmTC_21f54.dir/HAVE_SYS_IOCTL_H.c.o.d -o CMakeFiles/cmTC_21f54.dir/HAVE_SYS_IOCTL_H.c.o -c /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CheckIncludeFiles/HAVE_SYS_IOCTL_H.c
+Linking C executable cmTC_21f54
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_21f54.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_21f54.dir/HAVE_SYS_IOCTL_H.c.o -o cmTC_21f54  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Determining if files sys/select.h exist passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_0ae5c/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_0ae5c.dir/build.make CMakeFiles/cmTC_0ae5c.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_0ae5c.dir/HAVE_SYS_SELECT_H.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -fPIE -MD -MT CMakeFiles/cmTC_0ae5c.dir/HAVE_SYS_SELECT_H.c.o -MF CMakeFiles/cmTC_0ae5c.dir/HAVE_SYS_SELECT_H.c.o.d -o CMakeFiles/cmTC_0ae5c.dir/HAVE_SYS_SELECT_H.c.o -c /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CheckIncludeFiles/HAVE_SYS_SELECT_H.c
+Linking C executable cmTC_0ae5c
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_0ae5c.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_0ae5c.dir/HAVE_SYS_SELECT_H.c.o -o cmTC_0ae5c  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Determining if files sys/socket.h exist passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_e82ac/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_e82ac.dir/build.make CMakeFiles/cmTC_e82ac.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_e82ac.dir/HAVE_SYS_SOCKET_H.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -fPIE -MD -MT CMakeFiles/cmTC_e82ac.dir/HAVE_SYS_SOCKET_H.c.o -MF CMakeFiles/cmTC_e82ac.dir/HAVE_SYS_SOCKET_H.c.o.d -o CMakeFiles/cmTC_e82ac.dir/HAVE_SYS_SOCKET_H.c.o -c /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CheckIncludeFiles/HAVE_SYS_SOCKET_H.c
+Linking C executable cmTC_e82ac
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e82ac.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_e82ac.dir/HAVE_SYS_SOCKET_H.c.o -o cmTC_e82ac  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Determining if files sys/stat.h exist passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_0d32c/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_0d32c.dir/build.make CMakeFiles/cmTC_0d32c.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_0d32c.dir/HAVE_SYS_STAT_H.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -fPIE -MD -MT CMakeFiles/cmTC_0d32c.dir/HAVE_SYS_STAT_H.c.o -MF CMakeFiles/cmTC_0d32c.dir/HAVE_SYS_STAT_H.c.o.d -o CMakeFiles/cmTC_0d32c.dir/HAVE_SYS_STAT_H.c.o -c /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CheckIncludeFiles/HAVE_SYS_STAT_H.c
+Linking C executable cmTC_0d32c
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_0d32c.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_0d32c.dir/HAVE_SYS_STAT_H.c.o -o cmTC_0d32c  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Determining if files sys/types.h exist passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_dc2e1/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_dc2e1.dir/build.make CMakeFiles/cmTC_dc2e1.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_dc2e1.dir/HAVE_SYS_TYPES_H.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -fPIE -MD -MT CMakeFiles/cmTC_dc2e1.dir/HAVE_SYS_TYPES_H.c.o -MF CMakeFiles/cmTC_dc2e1.dir/HAVE_SYS_TYPES_H.c.o.d -o CMakeFiles/cmTC_dc2e1.dir/HAVE_SYS_TYPES_H.c.o -c /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CheckIncludeFiles/HAVE_SYS_TYPES_H.c
+Linking C executable cmTC_dc2e1
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_dc2e1.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_dc2e1.dir/HAVE_SYS_TYPES_H.c.o -o cmTC_dc2e1  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Determining if files sys/wait.h exist passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_0e84a/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_0e84a.dir/build.make CMakeFiles/cmTC_0e84a.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_0e84a.dir/HAVE_SYS_WAIT_H.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -fPIE -MD -MT CMakeFiles/cmTC_0e84a.dir/HAVE_SYS_WAIT_H.c.o -MF CMakeFiles/cmTC_0e84a.dir/HAVE_SYS_WAIT_H.c.o.d -o CMakeFiles/cmTC_0e84a.dir/HAVE_SYS_WAIT_H.c.o -c /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CheckIncludeFiles/HAVE_SYS_WAIT_H.c
+Linking C executable cmTC_0e84a
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_0e84a.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_0e84a.dir/HAVE_SYS_WAIT_H.c.o -o cmTC_0e84a  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Determining if files unistd.h exist passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_5e49d/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_5e49d.dir/build.make CMakeFiles/cmTC_5e49d.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_5e49d.dir/HAVE_UNISTD_H.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -fPIE -MD -MT CMakeFiles/cmTC_5e49d.dir/HAVE_UNISTD_H.c.o -MF CMakeFiles/cmTC_5e49d.dir/HAVE_UNISTD_H.c.o.d -o CMakeFiles/cmTC_5e49d.dir/HAVE_UNISTD_H.c.o -c /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CheckIncludeFiles/HAVE_UNISTD_H.c
+Linking C executable cmTC_5e49d
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5e49d.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_5e49d.dir/HAVE_UNISTD_H.c.o -o cmTC_5e49d  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Determining if the function vfork exists passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_8ff02/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_8ff02.dir/build.make CMakeFiles/cmTC_8ff02.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_8ff02.dir/CheckFunctionExists.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99 -DCHECK_FUNCTION_EXISTS=vfork -fPIE -MD -MT CMakeFiles/cmTC_8ff02.dir/CheckFunctionExists.c.o -MF CMakeFiles/cmTC_8ff02.dir/CheckFunctionExists.c.o.d -o CMakeFiles/cmTC_8ff02.dir/CheckFunctionExists.c.o -c /usr/share/cmake-3.22/Modules/CheckFunctionExists.c
+/usr/share/cmake-3.22/Modules/CheckFunctionExists.c:7:3: warning: incompatible redeclaration of library function 'vfork' [-Wincompatible-library-redeclaration]
+    7 |   CHECK_FUNCTION_EXISTS(void);
+      |   ^
+<command line>:3:31: note: expanded from macro 'CHECK_FUNCTION_EXISTS'
+    3 | #define CHECK_FUNCTION_EXISTS vfork
+      |                               ^
+/usr/share/cmake-3.22/Modules/CheckFunctionExists.c:7:3: note: 'vfork' is a builtin with type 'int (void)'
+<command line>:3:31: note: expanded from macro 'CHECK_FUNCTION_EXISTS'
+    3 | #define CHECK_FUNCTION_EXISTS vfork
+      |                               ^
+1 warning generated.
+Linking C executable cmTC_8ff02
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_8ff02.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99 -DCHECK_FUNCTION_EXISTS=vfork -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_8ff02.dir/CheckFunctionExists.c.o -o cmTC_8ff02  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Determining if files sys/time.h;time.h exist passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_31fb8/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_31fb8.dir/build.make CMakeFiles/cmTC_31fb8.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_31fb8.dir/TIME_WITH_SYS_TIME.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -fPIE -MD -MT CMakeFiles/cmTC_31fb8.dir/TIME_WITH_SYS_TIME.c.o -MF CMakeFiles/cmTC_31fb8.dir/TIME_WITH_SYS_TIME.c.o.d -o CMakeFiles/cmTC_31fb8.dir/TIME_WITH_SYS_TIME.c.o -c /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CheckIncludeFiles/TIME_WITH_SYS_TIME.c
+Linking C executable cmTC_31fb8
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_31fb8.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_31fb8.dir/TIME_WITH_SYS_TIME.c.o -o cmTC_31fb8  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Performing C SOURCE FILE Test HAVE_GCC_THREAD_LOCAL_STORAGE succeeded with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_7408c/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_7408c.dir/build.make CMakeFiles/cmTC_7408c.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_7408c.dir/src.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DHAVE_GCC_THREAD_LOCAL_STORAGE  -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -fPIE -MD -MT CMakeFiles/cmTC_7408c.dir/src.c.o -MF CMakeFiles/cmTC_7408c.dir/src.c.o.d -o CMakeFiles/cmTC_7408c.dir/src.c.o -c /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp/src.c
+Linking C executable cmTC_7408c
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_7408c.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_7408c.dir/src.c.o -o cmTC_7408c  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+Source file was:
+
+        __thread int tls;
+        int main(void) { return 0; }
+Determining if the include file stddef.h exists passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_08524/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_08524.dir/build.make CMakeFiles/cmTC_08524.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_08524.dir/CheckIncludeFile.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -fPIE -MD -MT CMakeFiles/cmTC_08524.dir/CheckIncludeFile.c.o -MF CMakeFiles/cmTC_08524.dir/CheckIncludeFile.c.o.d -o CMakeFiles/cmTC_08524.dir/CheckIncludeFile.c.o -c /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp/CheckIncludeFile.c
+Linking C executable cmTC_08524
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_08524.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_08524.dir/CheckIncludeFile.c.o -o cmTC_08524  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Determining size of pid_t passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_9d21f/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_9d21f.dir/build.make CMakeFiles/cmTC_9d21f.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_9d21f.dir/PID_T.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -fPIE -MD -MT CMakeFiles/cmTC_9d21f.dir/PID_T.c.o -MF CMakeFiles/cmTC_9d21f.dir/PID_T.c.o.d -o CMakeFiles/cmTC_9d21f.dir/PID_T.c.o -c /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CheckTypeSize/PID_T.c
+Linking C executable cmTC_9d21f
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_9d21f.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_9d21f.dir/PID_T.c.o -o cmTC_9d21f  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Determining size of size_t passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_48d3f/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_48d3f.dir/build.make CMakeFiles/cmTC_48d3f.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_48d3f.dir/SIZE_T.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -fPIE -MD -MT CMakeFiles/cmTC_48d3f.dir/SIZE_T.c.o -MF CMakeFiles/cmTC_48d3f.dir/SIZE_T.c.o.d -o CMakeFiles/cmTC_48d3f.dir/SIZE_T.c.o -c /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CheckTypeSize/SIZE_T.c
+Linking C executable cmTC_48d3f
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_48d3f.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_48d3f.dir/SIZE_T.c.o -o cmTC_48d3f  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Determining size of ssize_t passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_3ef2f/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_3ef2f.dir/build.make CMakeFiles/cmTC_3ef2f.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_3ef2f.dir/SSIZE_T.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -fPIE -MD -MT CMakeFiles/cmTC_3ef2f.dir/SSIZE_T.c.o -MF CMakeFiles/cmTC_3ef2f.dir/SSIZE_T.c.o.d -o CMakeFiles/cmTC_3ef2f.dir/SSIZE_T.c.o -c /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CheckTypeSize/SSIZE_T.c
+Linking C executable cmTC_3ef2f
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_3ef2f.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_3ef2f.dir/SSIZE_T.c.o -o cmTC_3ef2f  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Determining size of uint16_t passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_b3883/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_b3883.dir/build.make CMakeFiles/cmTC_b3883.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_b3883.dir/UINT16_T.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -fPIE -MD -MT CMakeFiles/cmTC_b3883.dir/UINT16_T.c.o -MF CMakeFiles/cmTC_b3883.dir/UINT16_T.c.o.d -o CMakeFiles/cmTC_b3883.dir/UINT16_T.c.o -c /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CheckTypeSize/UINT16_T.c
+Linking C executable cmTC_b3883
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_b3883.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_b3883.dir/UINT16_T.c.o -o cmTC_b3883  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Determining size of uint8_t passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_a4676/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_a4676.dir/build.make CMakeFiles/cmTC_a4676.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_a4676.dir/UINT8_T.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -fPIE -MD -MT CMakeFiles/cmTC_a4676.dir/UINT8_T.c.o -MF CMakeFiles/cmTC_a4676.dir/UINT8_T.c.o.d -o CMakeFiles/cmTC_a4676.dir/UINT8_T.c.o -c /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CheckTypeSize/UINT8_T.c
+Linking C executable cmTC_a4676
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a4676.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_a4676.dir/UINT8_T.c.o -o cmTC_a4676  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+
+Determining if the include file pthread.h exists passed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_924fa/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_924fa.dir/build.make CMakeFiles/cmTC_924fa.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_924fa.dir/CheckIncludeFile.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -fPIE -MD -MT CMakeFiles/cmTC_924fa.dir/CheckIncludeFile.c.o -MF CMakeFiles/cmTC_924fa.dir/CheckIncludeFile.c.o.d -o CMakeFiles/cmTC_924fa.dir/CheckIncludeFile.c.o -c /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp/CheckIncludeFile.c
+Linking C executable cmTC_924fa
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_924fa.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_924fa.dir/CheckIncludeFile.c.o -o cmTC_924fa  -latomic -lm 
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+
+
+

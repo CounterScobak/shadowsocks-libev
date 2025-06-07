@@ -1,0 +1,2 @@
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-ar qc lib/libbloom.a CMakeFiles/bloom.dir/libbloom/bloom.c.o CMakeFiles/bloom.dir/libbloom/murmur2/MurmurHash2.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/llvm-ranlib lib/libbloom.a

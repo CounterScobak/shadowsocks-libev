@@ -36,6 +36,8 @@
 #include <mbedtls/version.h>
 #include <mbedtls/md5.h>
 
+#include <mbedtls/md.h>
+
 #include "base64.h"
 #include "crypto.h"
 #include "stream.h"
@@ -107,7 +109,8 @@ crypto_md5(const unsigned char *d, size_t n, unsigned char *md)
     if (mbedtls_md5_ret(d, n, md) != 0)
         FATAL("Failed to calculate MD5");
 #else
-    mbedtls_md5(d, n, md);
+    const mbedtls_md_info_t *md_info = mbedtls_md_info_from_type(MBEDTLS_MD_MD5);
+    mbedtls_md(md_info, d, n, md);
 #endif
     return md;
 }

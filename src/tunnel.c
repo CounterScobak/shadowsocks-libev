@@ -34,6 +34,8 @@
 #include <arpa/inet.h>
 #include <netdb.h>
 #include <netinet/in.h>
+#include <netinet/tcp.h>
+#include <errno.h>
 #include <pthread.h>
 #endif
 #ifdef HAVE_CONFIG_H
@@ -512,7 +514,7 @@ remote_send_cb(EV_P_ ev_io *w, int revents)
                 }
                 // XXX: ConnectEx pending, check later in remote_send
                 if (WSAGetLastError() == ERROR_IO_PENDING) {
-                    err = CONNECT_IN_PROGRESS;
+                    err = EINPROGRESS;
                     break;
                 }
                 ERROR("ConnectEx");
@@ -549,7 +551,7 @@ remote_send_cb(EV_P_ ev_io *w, int revents)
             remote->addr = NULL;
 
             if (s == -1) {
-                if (errno == CONNECT_IN_PROGRESS) {
+                if (errno == EINPROGRESS) {
                     ev_io_start(EV_A_ & remote_send_ctx->io);
                     ev_timer_start(EV_A_ & remote_send_ctx->watcher);
                 } else {
@@ -819,7 +821,7 @@ accept_cb(EV_P_ ev_io *w, int revents)
     } else {
         int r = connect(remotefd, remote_addr, get_sockaddr_len(remote_addr));
 
-        if (r == -1 && errno != CONNECT_IN_PROGRESS) {
+        if (r == -1 && errno != EINPROGRESS) {
             ERROR("connect");
             close_and_free_remote(EV_A_ remote);
             close_and_free_server(EV_A_ server);
@@ -1408,8 +1410,9 @@ main(int argc, char **argv)
             FATAL("failed to resolve the provided hostname");
         }
         struct sockaddr *addr = (struct sockaddr *)storage;
-        init_udprelay(local_addr, local_port, addr, get_sockaddr_len(addr),
-                      tunnel_addr, mtu, crypto, listen_ctx.timeout, iface);
+//        init_udprelay(local_addr, local_port, addr, get_sockaddr_len(addr),
+//                      tunnel_addr, mtu, crypto, listen_ctx.timeout, iface);
+	init_udprelay(local_addr, local_port, mtu, crypto, listen_ctx.timeout, iface);
     }
 
     if (mode == UDP_ONLY) {

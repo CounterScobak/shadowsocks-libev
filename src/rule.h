@@ -33,6 +33,8 @@
 
 #include <libcork/ds.h>
 
+#include <pcre.h>
+
 #ifdef HAVE_PCRE_H
 #include <pcre.h>
 #elif HAVE_PCRE_PCRE_H

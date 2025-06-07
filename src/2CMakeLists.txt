@@ -1,0 +1,302 @@
+# Включаем опции сборки для ss-redir и ss-manager только на Linux, иначе выключаем
+if (LINUX)
+    option(WITH_SS_REDIR "Build ss-redir" ON)
+    option(WITH_SS_MANAGER "Build ss-manager" ON)
+else ()
+    option(WITH_SS_REDIR "Build ss-redir" OFF)
+    option(WITH_SS_MANAGER "Build ss-manager" OFF)
+endif ()
+
+# Списки исходников для различных компонентов проекта
+set(SS_ACL_SOURCE
+        acl.c
+        rule.c
+        )
+
+set(SS_CRYPTO_SOURCE
+        crypto.c
+        aead.c
+        stream.c
+        base64.c
+        )
+
+set(SS_PLUGIN_SOURCE
+        plugin.c
+        )
+
+set(SS_SHARED_SOURCES
+        ppbloom.c
+        utils.c
+        jconf.c
+        json.c
+        netutils.c
+        )
+# Для Windows (MINGW) добавляем winsock.c
+if (MINGW)
+    set(SS_SHARED_SOURCES ${SS_SHARED_SOURCES} winsock.c)
+endif ()
+
+# Собираем основные источники для разных целей
+set(LIBSHADOWSOCKS_LIBEV_SOURCE
+        ${SS_SHARED_SOURCES}
+        udprelay.c
+        cache.c
+        local.c
+        ${SS_CRYPTO_SOURCE}
+        ${SS_PLUGIN_SOURCE}
+        ${SS_ACL_SOURCE}
+        )
+
+set(SS_LOCAL_SOURCE
+        ${LIBSHADOWSOCKS_LIBEV_SOURCE}
+        )
+
+set(SS_TUNNEL_SOURCE
+        ${SS_SHARED_SOURCES}
+        udprelay.c
+        cache.c
+        tunnel.c
+        ${SS_CRYPTO_SOURCE}
+        ${SS_PLUGIN_SOURCE}
+        )
+
+set(SS_SERVER_SOURCE
+        ${SS_SHARED_SOURCES}
+        udprelay.c
+        cache.c
+        resolv.c   # Здесь подключается c-ares, поэтому важен include path!
+        server.c
+        ${SS_CRYPTO_SOURCE}
+        ${SS_PLUGIN_SOURCE}
+        ${SS_ACL_SOURCE}
+        )
+
+set(SS_MANAGER_SOURCE
+        ${SS_SHARED_SOURCES}
+        manager.c
+        )
+
+set(SS_REDIR_SOURCE
+        ${SS_SHARED_SOURCES}
+        udprelay.c
+        cache.c
+        redir.c
+        ${SS_CRYPTO_SOURCE}
+        ${SS_PLUGIN_SOURCE}
+        )
+
+# -------------------------------------------------------------------
+# Поиск и подключение include директорий и библиотек
+
+# На Darwin (macOS) особый поиск libsodium и c-ares, т.к. пути могут отличаться
+if (CMAKE_SYSTEM_NAME STREQUAL Darwin)
+    find_path(LIBSODIUM_INCLUDE_DIR sodium.h
+        PATHS
+        $ENV{LIBSODIUM_INCLUDE_DIR}
+        $ENV{LIBSODIUM_DIR}/include
+        /usr/local/libsodium/include
+        /opt/libsodium/include
+        /usr/local/include
+    )
+    include_directories(${LIBSODIUM_INCLUDE_DIR})
+
+    # Для c-ares (libudns) отдельно:
+    if(DEFINED LIBUDNS_INCLUDE_DIR)
+        include_directories(${LIBUDNS_INCLUDE_DIR})
+    else()
+        # Ищем ares.h в стандартных путях + твоём домашнем каталоге
+        find_path(LIBUDNS_INCLUDE_DIR ares.h
+            PATHS
+            $ENV{LIBUDNS_INCLUDE_DIR}
+            $ENV{LIBUDNS_DIR}/include
+            /usr/local/include
+            /usr/include
+            ${HOME}/c-ares/include
+        )
+        include_directories(${LIBUDNS_INCLUDE_DIR})
+    endif()
+endif ()
+
+# -------------------------------------------------------------------
+# Общий поиск и подключение libsodium (если не на Darwin или fallback)
+
+if (DEFINED LIBSODIUM_INCLUDE_DIR)
+    include_directories(${LIBSODIUM_INCLUDE_DIR})
+else()
+    # fallback: пытаемся найти sodium.h в типичных местах
+    find_path(LIBSODIUM_INCLUDE_DIR sodium.h
+        PATHS
+        $ENV{LIBSODIUM_INCLUDE_DIR}
+        $ENV{LIBSODIUM_DIR}/include
+        /usr/local/libsodium/include
+        /opt/libsodium/include
+        /usr/local/include
+    )
+    include_directories(${LIBSODIUM_INCLUDE_DIR})
+endif()
+
+# -------------------------------------------------------------------
+# Очень важный блок для c-ares (libudns):
+# Подключаем include директорию с ares.h и, что важно, с ares_build.h
+# (ares_build.h генерируется при сборке c-ares и лежит рядом с ares.h)
+if (DEFINED LIBUDNS_INCLUDE_DIR)
+    include_directories(${LIBUDNS_INCLUDE_DIR})
+else()
+    # Ищем директорию c-ares по следующим путям
+    find_path(LIBUDNS_INCLUDE_DIR ares.h
+        PATHS
+        $ENV{LIBUDNS_INCLUDE_DIR}
+        $ENV{LIBUDNS_DIR}/include
+        /usr/local/include
+        /usr/include
+        ${HOME}/c-ares/include    # твой локальный путь с c-ares
+    )
+    include_directories(${LIBUDNS_INCLUDE_DIR})
+endif()
+
+# Если понадобятся include директории для mbedtls и libev, подключаем их, если переданы
+if(DEFINED LIBMBEDTLS_INCLUDE_DIR)
+    include_directories(${LIBMBEDTLS_INCLUDE_DIR})
+endif()
+
+if(DEFINED LIBEV_INCLUDE_DIR)
+    include_directories(${LIBEV_INCLUDE_DIR})
+endif()
+
+# -------------------------------------------------------------------
+# Поиск статических библиотек при сборке статической версии
+if (WITH_STATIC)
+    find_library(LIBSODIUM libsodium.a)
+    find_library(LIBMBEDTLS libmbedtls.a)
+    find_library(LIBMBEDCRYPTO libmbedcrypto.a)
+    find_library(LIBEV libev.a)
+    find_library(LIBUDNS libcares.a)
+    find_library(LIBPCRE libpcre.a)
+
+    # Добавляем зависимости в список DEPS
+    list(APPEND DEPS
+            m
+            bloom
+            ${LIBEV}
+            ${LIBUDNS}
+            ${LIBPCRE}
+            ${LIBSODIUM}
+            ${LIBMBEDTLS}
+            ${LIBMBEDCRYPTO}
+            )
+
+    if (MINGW)
+        list(APPEND DEPS ws2_32 iphlpapi)
+        add_compile_definitions(CARES_STATICLIB PCRE_STATIC)
+    endif ()
+endif ()
+
+# -------------------------------------------------------------------
+# Поиск shared библиотек (разделяем static и shared)
+
+find_library(LIBSODIUM_SHARED sodium)
+find_library(LIBMBEDTLS_SHARED mbedtls)
+find_library(LIBMBEDCRYPTO_SHARED mbedcrypto)
+find_library(LIBEV_SHARED ev)
+find_library(LIBUDNS_SHARED cares)
+find_library(LIBPCRE_SHARED pcre)
+
+if (WITH_EMBEDDED_SRC)
+    list(APPEND DEPS_SHARED
+            m
+            bloom-shared
+            cork-shared
+            ipset-shared
+            ${LIBEV_SHARED}
+            ${LIBUDNS_SHARED}
+            ${LIBPCRE_SHARED}
+            ${LIBSODIUM_SHARED}
+            ${LIBMBEDTLS_SHARED}
+            ${LIBMBEDCRYPTO_SHARED}
+            )
+else ()
+    find_library(LIBBLOOM_SHARED bloom)
+    find_library(LIBCORK_SHARED cork)
+    find_library(LIBCORKIPSET_SHARED corkipset)
+    list(APPEND DEPS_SHARED
+            m
+            ${LIBBLOOM_SHARED}
+            ${LIBCORK_SHARED}
+            ${LIBCORKIPSET_SHARED}
+            ${LIBEV_SHARED}
+            ${LIBUDNS_SHARED}
+            ${LIBPCRE_SHARED}
+            ${LIBSODIUM_SHARED}
+            ${LIBMBEDTLS_SHARED}
+            ${LIBMBEDCRYPTO_SHARED}
+            )
+endif ()
+
+# -------------------------------------------------------------------
+# Подключаем поддержку потоков
+find_package (Threads)
+
+# -------------------------------------------------------------------
+# Сборка статической версии
+if (WITH_STATIC)
+    add_executable(ss-server ${SS_SERVER_SOURCE})
+    add_executable(ss-tunnel ${SS_TUNNEL_SOURCE})
+
+    if (WITH_SS_MANAGER)
+        add_executable(ss-manager ${SS_MANAGER_SOURCE})
+    else ()
+        add_executable(ss-manager EXCLUDE_FROM_ALL ${SS_MANAGER_SOURCE})
+    endif ()
+
+    add_executable(ss-local ${SS_LOCAL_SOURCE})
+
+    if (WITH_SS_REDIR)
+        add_executable(ss-redir ${SS_REDIR_SOURCE})
+    else ()
+        add_executable(ss-redir EXCLUDE_FROM_ALL ${SS_REDIR_SOURCE})
+    endif ()
+
+    add_library(shadowsocks-libev STATIC ${LIBSHADOWSOCKS_LIBEV_SOURCE})
+
+    # Определяем макросы компиляции для каждого target'а
+    target_compile_definitions(ss-server PUBLIC -DMODULE_REMOTE)
+    target_compile_definitions(ss-tunnel PUBLIC -DMODULE_TUNNEL)
+    target_compile_definitions(ss-manager PUBLIC -DMODULE_MANAGER)
+    target_compile_definitions(ss-local PUBLIC -DMODULE_LOCAL)
+    target_compile_definitions(ss-redir PUBLIC -DMODULE_REDIR)
+    target_compile_definitions(shadowsocks-libev PUBLIC -DMODULE_LOCAL -DLIB_ONLY)
+
+    # Добавляем include директорию для библиотеки shadowsocks-libev
+    target_include_directories(shadowsocks-libev PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
+
+    # Линкуем бинарники со статическими зависимостями
+    target_link_libraries(ss-server cork ipset ${DEPS})
+    target_link_libraries(ss-tunnel cork ${DEPS})
+    target_link_libraries(ss-manager m bloom cork ${LIBEV} ${LIBUDNS})
+    target_link_libraries(ss-local cork ipset ${DEPS})
+    target_link_libraries(ss-redir cork ipset ${DEPS})
+    target_link_libraries(shadowsocks-libev cork ipset ${DEPS})
+endif ()
+
+# -------------------------------------------------------------------
+# Здесь закомментированная часть для shared сборки,
+# если понадобится — можно раскомментировать и доработать
+
+# -------------------------------------------------------------------
+# Установка артефактов и misc targets
+install(DIRECTORY ${RUNTIME_SHARED_OUTPUT_DIRECTORY}/
+        USE_SOURCE_PERMISSIONS
+        DESTINATION bin)
+
+if (WITH_STATIC)
+    install(TARGETS shadowsocks-libev
+        ARCHIVE DESTINATION lib)
+endif ()
+
+install(FILES shadowsocks.h DESTINATION include)
+
+add_custom_target(distclean
+        COMMAND ${CMAKE_COMMAND} -E echo WARNING: distclean target is not functional
+        COMMAND ${CMAKE_COMMAND} -E echo Use 'git clean -fdx' instead
+        VERBATIM
+        )

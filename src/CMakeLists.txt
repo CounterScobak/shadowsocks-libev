@@ -93,8 +93,63 @@ find_path(LIBSODIUM_INCLUDE_DIR sodium.h
         /opt/libsodium/include
         /usr/local/include
 )
+
+if(DEFINED LIBUDNS_INCLUDE_DIR)
+    include_directories(${LIBUDNS_INCLUDE_DIR})
+else()
+    find_path(LIBUDNS_INCLUDE_DIR ares.h
+        PATHS
+        $ENV{LIBUDNS_INCLUDE_DIR}
+        $ENV{LIBUDNS_DIR}/include
+        /usr/local/include
+        /usr/include
+        ${HOME}/c-ares/include
+    )
+    include_directories(${LIBUDNS_INCLUDE_DIR})
+endif()
+
+
 include_directories(${LIBSODIUM_INCLUDE_DIR})
 endif ()
+
+#тут йоу
+if (DEFINED LIBSODIUM_INCLUDE_DIR)
+    include_directories(${LIBSODIUM_INCLUDE_DIR})
+else()
+    # fallback, если переменная не передана, попытка найти автоматически
+    find_path(LIBSODIUM_INCLUDE_DIR sodium.h
+        PATHS
+        $ENV{LIBSODIUM_INCLUDE_DIR}
+        $ENV{LIBSODIUM_DIR}/include
+        /usr/local/libsodium/include
+        /opt/libsodium/include
+        /usr/local/include
+    )
+    include_directories(${LIBSODIUM_INCLUDE_DIR})
+endif()
+
+if (DEFINED LIBUDNS_INCLUDE_DIR)
+    include_directories(${LIBUDNS_INCLUDE_DIR})
+else()
+    find_path(LIBUDNS_INCLUDE_DIR ares.h
+        PATHS
+        $ENV{LIBUDNS_INCLUDE_DIR}
+        $ENV{LIBUDNS_DIR}/include
+        /usr/local/include
+        /usr/include
+        ${HOME}/c-ares/include
+    )
+    include_directories(${LIBUDNS_INCLUDE_DIR})
+endif()
+
+
+if(DEFINED LIBMBEDTLS_INCLUDE_DIR)
+    include_directories(${LIBMBEDTLS_INCLUDE_DIR})
+endif()
+
+if(DEFINED LIBEV_INCLUDE_DIR)
+    include_directories(${LIBEV_INCLUDE_DIR})
+endif()
 
 if (WITH_STATIC)
 find_library(LIBSODIUM libsodium.a)
@@ -166,7 +221,7 @@ if (WITH_STATIC)
 # ------------------------------------------------------------------
 # Static
 # By default we use normal name for static, all shared targets will add a `-shared' suffix
-add_executable(ss-server ${SS_SERVER_SOURCE})
+add_executable(ss-server plugin.c local.c tunnel.c ${SS_SERVER_SOURCE})
 add_executable(ss-tunnel ${SS_TUNNEL_SOURCE})
 if (WITH_SS_MANAGER)
     add_executable(ss-manager ${SS_MANAGER_SOURCE})
@@ -191,7 +246,7 @@ target_compile_definitions(shadowsocks-libev PUBLIC -DMODULE_LOCAL -DLIB_ONLY)
 
 target_include_directories(shadowsocks-libev PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
 
-target_link_libraries(ss-server cork ipset ${DEPS})
+target_link_libraries(ss-server cork ipset ${DEPS} log)
 target_link_libraries(ss-tunnel cork ${DEPS})
 target_link_libraries(ss-manager m bloom cork ${LIBEV} ${LIBUDNS})
 target_link_libraries(ss-local cork ipset ${DEPS})
@@ -199,57 +254,57 @@ target_link_libraries(ss-redir cork ipset ${DEPS})
 target_link_libraries(shadowsocks-libev cork ipset ${DEPS})
 endif ()
 
-# ------------------------------------------------------------------
-# Shared
-# Shared target will have a `-shared' suffix
-# All shared dependency also have `-shared' suffix
-# For shared binary, we still use the same name as static, without `-shared', but will output to shared directory
-add_executable(ss-server-shared ${SS_SERVER_SOURCE})
-add_executable(ss-tunnel-shared ${SS_TUNNEL_SOURCE})
-if (WITH_SS_MANAGER)
-    add_executable(ss-manager-shared ${SS_MANAGER_SOURCE})
-else ()
-    add_executable(ss-manager-shared EXCLUDE_FROM_ALL ${SS_MANAGER_SOURCE})
-endif ()
-add_executable(ss-local-shared ${SS_LOCAL_SOURCE})
-if (WITH_SS_REDIR)
-    add_executable(ss-redir-shared ${SS_REDIR_SOURCE})
-else ()
-    add_executable(ss-redir-shared EXCLUDE_FROM_ALL ${SS_REDIR_SOURCE})
-endif ()
-add_library(shadowsocks-libev-shared SHARED ${LIBSHADOWSOCKS_LIBEV_SOURCE})
-
-target_compile_definitions(ss-server-shared PUBLIC -DMODULE_REMOTE)
-target_compile_definitions(ss-tunnel-shared PUBLIC -DMODULE_TUNNEL)
-target_compile_definitions(ss-manager-shared PUBLIC -DMODULE_MANAGER)
-target_compile_definitions(ss-local-shared PUBLIC -DMODULE_LOCAL)
-target_compile_definitions(ss-redir-shared PUBLIC -DMODULE_REDIR)
-target_compile_definitions(shadowsocks-libev-shared PUBLIC -DMODULE_LOCAL -DLIB_ONLY)
-
-target_include_directories(shadowsocks-libev-shared PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
-
-target_link_libraries(ss-server-shared ${DEPS_SHARED})
-target_link_libraries(ss-tunnel-shared ${DEPS_SHARED})
-target_link_libraries(ss-manager-shared ${CMAKE_THREAD_LIBS_INIT} ${LIBEV_SHARED} ${LIBUDNS_SHARED} ${DEPS_SHARED})
-target_link_libraries(ss-local-shared ${DEPS_SHARED})
-target_link_libraries(ss-redir-shared ${DEPS_SHARED})
-target_link_libraries(shadowsocks-libev-shared ${DEPS_SHARED})
-
-set_target_properties(ss-server-shared PROPERTIES OUTPUT_NAME ss-server)
-set_target_properties(ss-tunnel-shared PROPERTIES OUTPUT_NAME ss-tunnel)
-set_target_properties(ss-manager-shared PROPERTIES OUTPUT_NAME ss-manager)
-set_target_properties(ss-local-shared PROPERTIES OUTPUT_NAME ss-local)
-set_target_properties(ss-redir-shared PROPERTIES OUTPUT_NAME ss-redir)
-
-set_target_properties(ss-server-shared ss-tunnel-shared ss-manager-shared ss-local-shared ss-redir-shared
-        PROPERTIES
-        RUNTIME_OUTPUT_DIRECTORY ${RUNTIME_SHARED_OUTPUT_DIRECTORY}
-        )
-
-set_target_properties(shadowsocks-libev-shared PROPERTIES OUTPUT_NAME shadowsocks-libev)
-target_compile_definitions(shadowsocks-libev-shared PUBLIC -DMODULE_LOCAL)
-target_link_libraries(shadowsocks-libev-shared ${DEPS_SHARED})
-
+## ------------------------------------------------------------------
+## Shared
+## Shared target will have a `-shared' suffix
+## All shared dependency also have `-shared' suffix
+## For shared binary, we still use the same name as static, without `-shared', but will output to shared directory
+#add_executable(ss-server-shared ${SS_SERVER_SOURCE})
+#add_executable(ss-tunnel-shared ${SS_TUNNEL_SOURCE})
+#if (WITH_SS_MANAGER)
+#    add_executable(ss-manager-shared ${SS_MANAGER_SOURCE})
+#else ()
+#    add_executable(ss-manager-shared EXCLUDE_FROM_ALL ${SS_MANAGER_SOURCE})
+#endif ()
+#add_executable(ss-local-shared ${SS_LOCAL_SOURCE})
+#if (WITH_SS_REDIR)
+#    add_executable(ss-redir-shared ${SS_REDIR_SOURCE})
+#else ()
+#    add_executable(ss-redir-shared EXCLUDE_FROM_ALL ${SS_REDIR_SOURCE})
+#endif ()
+#add_library(shadowsocks-libev-shared SHARED ${LIBSHADOWSOCKS_LIBEV_SOURCE})
+#
+#target_compile_definitions(ss-server-shared PUBLIC -DMODULE_REMOTE)
+#target_compile_definitions(ss-tunnel-shared PUBLIC -DMODULE_TUNNEL)
+#target_compile_definitions(ss-manager-shared PUBLIC -DMODULE_MANAGER)
+#target_compile_definitions(ss-local-shared PUBLIC -DMODULE_LOCAL)
+#target_compile_definitions(ss-redir-shared PUBLIC -DMODULE_REDIR)
+#target_compile_definitions(shadowsocks-libev-shared PUBLIC -DMODULE_LOCAL -DLIB_ONLY)
+#
+#target_include_directories(shadowsocks-libev-shared PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
+#
+#target_link_libraries(ss-server-shared ${DEPS_SHARED})
+#target_link_libraries(ss-tunnel-shared ${DEPS_SHARED})
+#target_link_libraries(ss-manager-shared ${CMAKE_THREAD_LIBS_INIT} ${LIBEV_SHARED} ${LIBUDNS_SHARED} ${DEPS_SHARED})
+#target_link_libraries(ss-local-shared ${DEPS_SHARED})
+#target_link_libraries(ss-redir-shared ${DEPS_SHARED})
+#target_link_libraries(shadowsocks-libev-shared ${DEPS_SHARED})
+#
+#set_target_properties(ss-server-shared PROPERTIES OUTPUT_NAME ss-server)
+#set_target_properties(ss-tunnel-shared PROPERTIES OUTPUT_NAME ss-tunnel)
+#set_target_properties(ss-manager-shared PROPERTIES OUTPUT_NAME ss-manager)
+#set_target_properties(ss-local-shared PROPERTIES OUTPUT_NAME ss-local)
+#set_target_properties(ss-redir-shared PROPERTIES OUTPUT_NAME ss-redir)
+#
+#set_target_properties(ss-server-shared ss-tunnel-shared ss-manager-shared ss-local-shared ss-redir-shared
+#        PROPERTIES
+#        RUNTIME_OUTPUT_DIRECTORY ${RUNTIME_SHARED_OUTPUT_DIRECTORY}
+#        )
+#
+#set_target_properties(shadowsocks-libev-shared PROPERTIES OUTPUT_NAME shadowsocks-libev)
+#target_compile_definitions(shadowsocks-libev-shared PUBLIC -DMODULE_LOCAL)
+#target_link_libraries(shadowsocks-libev-shared ${DEPS_SHARED})
+#
 # ------------------------------------------------------------------
 # Misc
 # Recommend to install shared by default
@@ -262,8 +317,8 @@ if (WITH_STATIC)
         ARCHIVE DESTINATION lib)
 endif ()
 
-install(TARGETS shadowsocks-libev-shared
-        LIBRARY DESTINATION lib)
+#install(TARGETS shadowsocks-libev-shared
+#        LIBRARY DESTINATION lib)
 
 install(FILES shadowsocks.h DESTINATION include)
 

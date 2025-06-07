@@ -24,6 +24,15 @@
 #include "config.h"
 #endif
 
+//-----------------------------------------------
+#include <netinet/tcp.h>
+#include <sys/socket.h>
+#include <fcntl.h>
+#include <errno.h>
+#include <linux/errno.h>
+
+//------------------------------------------------
+
 #include <sys/stat.h>
 #include <sys/types.h>
 #include <fcntl.h>
@@ -774,7 +783,7 @@ connect_to_remote(EV_P_ struct addrinfo *res,
             }
             // XXX: ConnectEx pending, check later in remote_send
             if (WSAGetLastError() == ERROR_IO_PENDING) {
-                err = CONNECT_IN_PROGRESS;
+                err = EINPROGRESS;
                 break;
             }
             ERROR("ConnectEx");
@@ -809,7 +818,7 @@ connect_to_remote(EV_P_ struct addrinfo *res,
             s = send(sockfd, server->buf->data + server->buf->idx, server->buf->len, 0);
 #endif
         if (s == -1) {
-            if (errno == CONNECT_IN_PROGRESS) {
+            if (errno == EINPROGRESS) {
                 // The remote server doesn't support tfo or it's the first connection to the server.
                 // It will automatically fall back to conventional TCP.
             } else if (errno == EOPNOTSUPP || errno == EPROTONOSUPPORT ||
@@ -829,7 +838,7 @@ connect_to_remote(EV_P_ struct addrinfo *res,
     if (!fast_open) {
         int r = connect(sockfd, res->ai_addr, res->ai_addrlen);
 
-        if (r == -1 && errno != CONNECT_IN_PROGRESS) {
+        if (r == -1 && errno != EINPROGRESS) {
             ERROR("connect");
             close_and_free_remote(EV_A_ remote);
             return NULL;

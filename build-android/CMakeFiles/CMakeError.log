@@ -1,0 +1,210 @@
+Determining if files ev.h exist failed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_12b69/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_12b69.dir/build.make CMakeFiles/cmTC_12b69.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_12b69.dir/HAVE_EV_H.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -fPIE -MD -MT CMakeFiles/cmTC_12b69.dir/HAVE_EV_H.c.o -MF CMakeFiles/cmTC_12b69.dir/HAVE_EV_H.c.o.d -o CMakeFiles/cmTC_12b69.dir/HAVE_EV_H.c.o -c /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CheckIncludeFiles/HAVE_EV_H.c
+/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CheckIncludeFiles/HAVE_EV_H.c:2:10: fatal error: 'ev.h' file not found
+    2 | #include <ev.h>
+      |          ^~~~~~
+1 error generated.
+gmake[1]: *** [CMakeFiles/cmTC_12b69.dir/build.make:79: CMakeFiles/cmTC_12b69.dir/HAVE_EV_H.c.o] Error 1
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+gmake: *** [Makefile:127: cmTC_12b69/fast] Error 2
+
+
+Source:
+/* */
+#include <ev.h>
+
+
+int main(void){return 0;}
+
+Determining if the function socket exists in the socket failed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_69d9b/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_69d9b.dir/build.make CMakeFiles/cmTC_69d9b.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_69d9b.dir/CheckFunctionExists.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99 -DCHECK_FUNCTION_EXISTS=socket -fPIE -MD -MT CMakeFiles/cmTC_69d9b.dir/CheckFunctionExists.c.o -MF CMakeFiles/cmTC_69d9b.dir/CheckFunctionExists.c.o.d -o CMakeFiles/cmTC_69d9b.dir/CheckFunctionExists.c.o -c /usr/share/cmake-3.22/Modules/CheckFunctionExists.c
+Linking C executable cmTC_69d9b
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_69d9b.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99 -DCHECK_FUNCTION_EXISTS=socket -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_69d9b.dir/CheckFunctionExists.c.o -o cmTC_69d9b  -lsocket -latomic -lm 
+ld.lld: error: unable to find library -lsocket
+clang: error: linker command failed with exit code 1 (use -v to see invocation)
+gmake[1]: *** [CMakeFiles/cmTC_69d9b.dir/build.make:100: cmTC_69d9b] Error 1
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+gmake: *** [Makefile:127: cmTC_69d9b/fast] Error 2
+
+
+
+Determining if files pcre.h exist failed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_ae6ba/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_ae6ba.dir/build.make CMakeFiles/cmTC_ae6ba.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_ae6ba.dir/HAVE_PCRE_H.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -fPIE -MD -MT CMakeFiles/cmTC_ae6ba.dir/HAVE_PCRE_H.c.o -MF CMakeFiles/cmTC_ae6ba.dir/HAVE_PCRE_H.c.o.d -o CMakeFiles/cmTC_ae6ba.dir/HAVE_PCRE_H.c.o -c /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CheckIncludeFiles/HAVE_PCRE_H.c
+/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CheckIncludeFiles/HAVE_PCRE_H.c:2:10: fatal error: 'pcre.h' file not found
+    2 | #include <pcre.h>
+      |          ^~~~~~~~
+1 error generated.
+gmake[1]: *** [CMakeFiles/cmTC_ae6ba.dir/build.make:79: CMakeFiles/cmTC_ae6ba.dir/HAVE_PCRE_H.c.o] Error 1
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+gmake: *** [Makefile:127: cmTC_ae6ba/fast] Error 2
+
+
+Source:
+/* */
+#include <pcre.h>
+
+
+int main(void){return 0;}
+
+Determining if files pcre/pcre.h exist failed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_67a23/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_67a23.dir/build.make CMakeFiles/cmTC_67a23.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_67a23.dir/HAVE_PCRE_PCRE_H.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -fPIE -MD -MT CMakeFiles/cmTC_67a23.dir/HAVE_PCRE_PCRE_H.c.o -MF CMakeFiles/cmTC_67a23.dir/HAVE_PCRE_PCRE_H.c.o.d -o CMakeFiles/cmTC_67a23.dir/HAVE_PCRE_PCRE_H.c.o -c /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CheckIncludeFiles/HAVE_PCRE_PCRE_H.c
+/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CheckIncludeFiles/HAVE_PCRE_PCRE_H.c:2:10: fatal error: 'pcre/pcre.h' file not found
+    2 | #include <pcre/pcre.h>
+      |          ^~~~~~~~~~~~~
+1 error generated.
+gmake[1]: *** [CMakeFiles/cmTC_67a23.dir/build.make:79: CMakeFiles/cmTC_67a23.dir/HAVE_PCRE_PCRE_H.c.o] Error 1
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+gmake: *** [Makefile:127: cmTC_67a23/fast] Error 2
+
+
+Source:
+/* */
+#include <pcre/pcre.h>
+
+
+int main(void){return 0;}
+
+Determining if files ares.h exist failed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_0177b/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_0177b.dir/build.make CMakeFiles/cmTC_0177b.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_0177b.dir/HAVE_ARES_H.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -fPIE -MD -MT CMakeFiles/cmTC_0177b.dir/HAVE_ARES_H.c.o -MF CMakeFiles/cmTC_0177b.dir/HAVE_ARES_H.c.o.d -o CMakeFiles/cmTC_0177b.dir/HAVE_ARES_H.c.o -c /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CheckIncludeFiles/HAVE_ARES_H.c
+/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CheckIncludeFiles/HAVE_ARES_H.c:2:10: fatal error: 'ares.h' file not found
+    2 | #include <ares.h>
+      |          ^~~~~~~~
+1 error generated.
+gmake[1]: *** [CMakeFiles/cmTC_0177b.dir/build.make:79: CMakeFiles/cmTC_0177b.dir/HAVE_ARES_H.c.o] Error 1
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+gmake: *** [Makefile:127: cmTC_0177b/fast] Error 2
+
+
+Source:
+/* */
+#include <ares.h>
+
+
+int main(void){return 0;}
+
+Determining if files vfork.h exist failed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_5c6de/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_5c6de.dir/build.make CMakeFiles/cmTC_5c6de.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_5c6de.dir/HAVE_VFORK_H.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -fPIE -MD -MT CMakeFiles/cmTC_5c6de.dir/HAVE_VFORK_H.c.o -MF CMakeFiles/cmTC_5c6de.dir/HAVE_VFORK_H.c.o.d -o CMakeFiles/cmTC_5c6de.dir/HAVE_VFORK_H.c.o -c /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CheckIncludeFiles/HAVE_VFORK_H.c
+/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CheckIncludeFiles/HAVE_VFORK_H.c:2:10: fatal error: 'vfork.h' file not found
+    2 | #include <vfork.h>
+      |          ^~~~~~~~~
+1 error generated.
+gmake[1]: *** [CMakeFiles/cmTC_5c6de.dir/build.make:79: CMakeFiles/cmTC_5c6de.dir/HAVE_VFORK_H.c.o] Error 1
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+gmake: *** [Makefile:127: cmTC_5c6de/fast] Error 2
+
+
+Source:
+/* */
+#include <vfork.h>
+
+
+int main(void){return 0;}
+
+Performing C SOURCE FILE Test CMAKE_HAVE_LIBC_PTHREAD failed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_76952/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_76952.dir/build.make CMakeFiles/cmTC_76952.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_76952.dir/src.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DCMAKE_HAVE_LIBC_PTHREAD  -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99  -fPIE -MD -MT CMakeFiles/cmTC_76952.dir/src.c.o -MF CMakeFiles/cmTC_76952.dir/src.c.o.d -o CMakeFiles/cmTC_76952.dir/src.c.o -c /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp/src.c
+/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp/src.c:13:3: error: call to undeclared function 'pthread_cancel'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]
+   13 |   pthread_cancel(thread);
+      |   ^
+/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp/src.c:13:3: note: did you mean 'pthread_once'?
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot/usr/include/pthread.h:250:5: note: 'pthread_once' declared here
+  250 | int pthread_once(pthread_once_t* _Nonnull __once, void (* _Nonnull __init_routine)(void));
+      |     ^
+1 error generated.
+gmake[1]: *** [CMakeFiles/cmTC_76952.dir/build.make:79: CMakeFiles/cmTC_76952.dir/src.c.o] Error 1
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+gmake: *** [Makefile:127: cmTC_76952/fast] Error 2
+
+
+Source file was:
+#include <pthread.h>
+
+static void* test_func(void* data)
+{
+  return data;
+}
+
+int main(void)
+{
+  pthread_t thread;
+  pthread_create(&thread, NULL, test_func, NULL);
+  pthread_detach(thread);
+  pthread_cancel(thread);
+  pthread_join(thread, NULL);
+  pthread_atfork(NULL, NULL, NULL);
+  pthread_exit(NULL);
+
+  return 0;
+}
+
+Determining if the function pthread_create exists in the pthreads failed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_64377/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_64377.dir/build.make CMakeFiles/cmTC_64377.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_64377.dir/CheckFunctionExists.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99 -DCHECK_FUNCTION_EXISTS=pthread_create -fPIE -MD -MT CMakeFiles/cmTC_64377.dir/CheckFunctionExists.c.o -MF CMakeFiles/cmTC_64377.dir/CheckFunctionExists.c.o.d -o CMakeFiles/cmTC_64377.dir/CheckFunctionExists.c.o -c /usr/share/cmake-3.22/Modules/CheckFunctionExists.c
+Linking C executable cmTC_64377
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_64377.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99 -DCHECK_FUNCTION_EXISTS=pthread_create -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_64377.dir/CheckFunctionExists.c.o -o cmTC_64377  -lpthreads -latomic -lm 
+ld.lld: error: unable to find library -lpthreads
+clang: error: linker command failed with exit code 1 (use -v to see invocation)
+gmake[1]: *** [CMakeFiles/cmTC_64377.dir/build.make:100: cmTC_64377] Error 1
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+gmake: *** [Makefile:127: cmTC_64377/fast] Error 2
+
+
+
+Determining if the function pthread_create exists in the pthread failed with the following output:
+Change Dir: /home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_5c228/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_5c228.dir/build.make CMakeFiles/cmTC_5c228.dir/build
+gmake[1]: Entering directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_5c228.dir/CheckFunctionExists.c.o
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot   -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99 -DCHECK_FUNCTION_EXISTS=pthread_create -fPIE -MD -MT CMakeFiles/cmTC_5c228.dir/CheckFunctionExists.c.o -MF CMakeFiles/cmTC_5c228.dir/CheckFunctionExists.c.o.d -o CMakeFiles/cmTC_5c228.dir/CheckFunctionExists.c.o -c /usr/share/cmake-3.22/Modules/CheckFunctionExists.c
+Linking C executable cmTC_5c228
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5c228.dir/link.txt --verbose=1
+/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/bin/clang --target=aarch64-none-linux-android21 --sysroot=/home/counter/Android/Sdk/ndk/29.0.13113456/toolchains/llvm/prebuilt/linux-x86_64/sysroot -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=gnu99 -DCHECK_FUNCTION_EXISTS=pthread_create -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments    CMakeFiles/cmTC_5c228.dir/CheckFunctionExists.c.o -o cmTC_5c228  -lpthread -latomic -lm 
+ld.lld: error: unable to find library -lpthread
+clang: error: linker command failed with exit code 1 (use -v to see invocation)
+gmake[1]: *** [CMakeFiles/cmTC_5c228.dir/build.make:100: cmTC_5c228] Error 1
+gmake[1]: Leaving directory '/home/counter/AndroidStudioProjects/ShadowsocksClient/shadowsocks-libev/build-android/CMakeFiles/CMakeTmp'
+gmake: *** [Makefile:127: cmTC_5c228/fast] Error 2
+
+
+
